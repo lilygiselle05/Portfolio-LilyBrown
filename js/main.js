@@ -15,6 +15,30 @@
     else window.addEventListener('load', finish, { once: true });
   }
 
+  /* ---------- Image placeholders: a soft shimmer holds each frame until its picture arrives ---------- */
+  // Pictures stay hidden (no broken-image icon or alt text) until loaded, then fade in.
+  const settle = (el, frame) => {
+    el.classList.remove('media-pending');
+    el.classList.add('media-in');
+    if (frame) frame.classList.remove('media-wait');
+  };
+  const watchMedia = (el, frame) => {
+    if (el.tagName === 'IMG' && el.getAttribute('src') && el.complete) {
+      if (!el.naturalWidth) el.classList.add('media-pending'); // already failed: keep the icon hidden
+      return;
+    }
+    el.classList.add('media-pending');
+    if (frame) frame.classList.add('media-wait');
+    if (el.tagName === 'VIDEO') return; // revealed by loadSlide once its poster frame has loaded
+    el.addEventListener('load', () => settle(el, frame), { once: true });
+    el.addEventListener('error', () => { if (frame) frame.classList.remove('media-wait'); }, { once: true });
+  };
+  // Only a parent that holds just the picture gets the shimmer; other images simply fade in.
+  document.querySelectorAll('main img, main video[data-src]').forEach((el) => {
+    const p = el.parentElement;
+    watchMedia(el, p && p.children.length === 1 ? p : null);
+  });
+
   /* ---------- Page transitions for browsers without built-in ones ---------- */
   if (html.classList.contains('no-vt') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.addEventListener('click', (e) => {
@@ -106,7 +130,12 @@
     const media = slide.querySelector('img[data-src], video[data-src]');
     if (!media) return;
     if (media.tagName === 'VIDEO') {
-      if (media.dataset.poster) media.poster = media.dataset.poster;
+      if (media.dataset.poster) {
+        media.poster = media.dataset.poster;
+        const still = new Image();
+        still.onload = still.onerror = () => settle(media, slide);
+        still.src = media.dataset.poster;
+      } else settle(media, slide);
       media.src = media.dataset.src;
     } else {
       media.src = media.dataset.src;
@@ -225,6 +254,7 @@
       t.alt = '';
       t.loading = 'lazy';
       b.appendChild(t);
+      watchMedia(t, b);
       if (slide.classList.contains('is-video')) b.classList.add('is-video');
       b.addEventListener('click', () => go(i));
       thumbs.appendChild(b);

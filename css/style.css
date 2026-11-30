@@ -577,7 +577,7 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
   box-sizing: content-box;
   padding: 0; margin: 0;
   border: 4px solid var(--pink);
-  background: var(--brown);
+  background-color: var(--brown);
   cursor: pointer;
   transform: translate(-50%, -50%) translateX(var(--tx, 0px)) scale(var(--s, 1));
   transition: transform .55s cubic-bezier(.2, .7, .2, 1), opacity .45s;
@@ -588,7 +588,7 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
   pointer-events: none; -webkit-user-drag: none;
   filter: var(--dim); transition: filter .45s;
 }
-.gallery .slide { background: var(--letterbox); }
+.gallery .slide { background-color: var(--letterbox); }
 .car-probe { position: absolute; width: var(--w); height: 0; visibility: hidden; pointer-events: none; }
 .slide.is-video::after {
   content: "\25B6  Reel";
@@ -658,6 +658,25 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
 .gallery .car-meta { color: var(--brown); }
 .gallery .car-thumb img { filter: brightness(.75) saturate(.85); }
 .gallery .car-thumb:hover img, .gallery .car-thumb.is-active img { filter: none; }
+
+/* ---------- Image placeholders: a soft light sweeps across each frame until its picture loads ---------- */
+@keyframes media-shimmer { from { background-position: 130% 0, 0 0; } to { background-position: -30% 0, 0 0; } }
+@keyframes media-in { from { opacity: 0; } }
+.media-wait {
+  --shine: rgb(255 254 248 / .6);
+  --wait-tint: rgb(190 181 162 / .3);
+  background-image:
+    linear-gradient(100deg, transparent 35%, var(--shine) 50%, transparent 65%),
+    linear-gradient(var(--wait-tint), var(--wait-tint));
+  background-size: 250% 100%, 100% 100%;
+  background-repeat: no-repeat;
+  animation: media-shimmer 1.4s ease-in-out infinite;
+}
+/* On the brown role pages the sweep is a faint cream glow instead */
+.slide.media-wait, .car-thumb.media-wait { --shine: rgb(250 244 230 / .16); --wait-tint: rgb(250 244 230 / .06); }
+.gallery .slide.media-wait, .gallery .car-thumb.media-wait { --shine: rgb(255 254 248 / .6); --wait-tint: rgb(190 181 162 / .3); }
+.media-pending { opacity: 0; }
+.media-in { animation: media-in .45s ease both; }
 
 .car-caption {
   display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -970,7 +989,7 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
 .case-quote footer { margin-top: 8px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--pink); }
 .chips { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { margin: 0 !important; padding: 6px 12px 5px; background: var(--pink); color: var(--white); font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: .02em; }
-.case-figure { margin: 18px 0 0; border: 4px solid var(--pink); background: var(--white); }
+.case-figure { margin: 18px 0 0; border: 4px solid var(--pink); background-color: var(--white); }
 .case-figure img { width: 100%; height: auto; }
 .swatches { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
 .swatches li { margin: 0 !important; display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
