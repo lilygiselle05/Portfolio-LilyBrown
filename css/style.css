@@ -70,9 +70,16 @@ html.intro .intro-screen {
   background: var(--cream);
   padding: env(safe-area-inset-top, 0px) var(--gutter-r) env(safe-area-inset-bottom, 0px) var(--gutter-l);
   /* Safety net: fades out on its own even if the page never reports "loaded" */
-  animation: intro-out .5s ease 2.8s forwards;
+  animation: intro-out .5s ease 10.5s forwards;
 }
 html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
+/* Fresh loads after the first page of a visit (a refresh or a page opened directly): the same cover
+   hides the page until it is fully laid out, but with no minimum time; the logo only fades in if the
+   wait is long enough to notice. Clicking between pages keeps the cross-fade instead. */
+html.intro-quick .intro-screen { animation-delay: 4.5s; }
+html.intro-quick .loader-inner { opacity: 0; animation: quick-logo .3s ease .45s forwards; }
+html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease forwards; }
+@keyframes quick-logo { to { opacity: 1; } }
 .loader-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .loader-logo {
   width: clamp(96px, 14vw, 150px); height: auto; aspect-ratio: 1; object-fit: cover; clip-path: circle(47.5%);

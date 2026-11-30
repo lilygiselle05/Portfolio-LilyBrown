@@ -7,14 +7,24 @@
      broken image can never leave the loading screen stuck. ---------- */
   if (html.classList.contains('intro')) {
     const shownAt = performance.now();
+    const quick = html.classList.contains('intro-quick'); // repeat load: no minimum time
     let done = false;
     const finish = () => {
       if (done) return;
       done = true;
-      const wait = Math.max(0, 1200 - (performance.now() - shownAt));
+      const wait = quick ? 0 : Math.max(0, 1200 - (performance.now() - shownAt));
       setTimeout(() => {
-        html.classList.add('intro-done');
-        setTimeout(() => html.classList.remove('intro', 'intro-done'), 600);
+        // two frames so the final layout is painted underneath before the cover lifts
+        // (with a timer fallback: background tabs don't draw frames)
+        let lifted = false;
+        const lift = () => {
+          if (lifted) return;
+          lifted = true;
+          html.classList.add('intro-done');
+          setTimeout(() => html.classList.remove('intro', 'intro-done', 'intro-quick'), quick ? 320 : 600);
+        };
+        requestAnimationFrame(() => requestAnimationFrame(lift));
+        setTimeout(lift, 150);
       }, wait);
     };
     const settled = (img) => new Promise((resolve) => {
@@ -46,7 +56,7 @@
     pageLoaded
       .then(() => Promise.all([document.fonts ? document.fonts.ready : null, ...openingPictures()]))
       .then(finish, finish);
-    setTimeout(finish, 10000);
+    setTimeout(finish, quick ? 4000 : 10000);
   }
 
   /* ---------- Image placeholders: a soft shimmer holds each frame until its picture arrives ---------- */

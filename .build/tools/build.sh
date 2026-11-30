@@ -31,7 +31,7 @@ cat <<EOF
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <script>if (!('onpagereveal' in window)) document.documentElement.classList.add('no-vt');</script>
 <!-- Loading screen: shown once per visit (first page only), skipped when animations are turned off -->
-<script>try { if (!sessionStorage.getItem('lb-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('intro'); sessionStorage.setItem('lb-intro', '1'); } } catch (e) {}</script>
+<script>try { (function (h) { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; if (!sessionStorage.getItem('lb-intro')) { h.classList.add('intro'); sessionStorage.setItem('lb-intro', '1'); } else { h.classList.add('intro', 'intro-quick'); addEventListener('pagereveal', function (e) { if (e.viewTransition) h.classList.remove('intro', 'intro-quick'); }); } })(document.documentElement); } catch (e) {}</script>
 <!-- Loads the next page in the background when a visitor hovers a link, so it opens instantly (Chrome/Edge) -->
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"selector_matches":"a[href\$='.html']"},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -402,7 +402,7 @@ cat <<'EOF'
     <p class="role-sub">Social Media Intern</p>
   </header>
   <div class="role-top wrap">
-    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>restaurants and hospitality brands, health and wellness practices, home services and B2B organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
+    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>home services companies, health and wellness practices, a fashion resale app, B2B tech and community organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
     <section class="featured-results" id="results" aria-labelledby="results-title">
     <h2 class="results-title" id="results-title">Featured Client Results</h2>
     <ul class="fr-grid">
