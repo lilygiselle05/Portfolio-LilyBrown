@@ -152,10 +152,10 @@ cat <<'EOF'
         <div class="intro-text">
           <h1 class="intro-name"><span class="sr-only">Lily Brown</span><span class="script halo" aria-hidden="true">Lily</span><span class="intro-last" aria-hidden="true">Brown</span></h1>
           <p class="intro-bio"><b>Senior at James Madison University</b> studying Marketing with a concentration in <b>Digital Marketing.</b> I blend <b>creativity and strategy</b> to build content that connects brands with their audiences.</p>
-          <a class="teaser" href="#numbers" aria-label="See my results: 390%+ engagement growth, 176K+ Instagram views, 900%+ link click growth">
+          <a class="teaser" href="#numbers" aria-label="See my results: 390%+ engagement growth, 176K+ Instagram views, 60%+ impression growth">
             <span class="teaser-stat"><b>390%+</b><span>engagement growth</span></span>
             <span class="teaser-stat"><b>176K+</b><span>Instagram views</span></span>
-            <span class="teaser-stat"><b>900%+</b><span>link click growth</span></span>
+            <span class="teaser-stat"><b>60%+</b><span>impression growth</span></span>
             <span class="teaser-more">See my results <svg aria-hidden="true"><use href="#i-down"/></svg></span>
           </a>
           <div class="btn-row">
@@ -176,7 +176,7 @@ cat <<'EOF'
     <h2 class="featured-title" id="numbers-title"><span class="script halo">By the</span> <span class="featured-word">Numbers</span></h2>
     <ul class="numbers-grid">
       <li><a class="ntile" href="kme-digital.html#results"><b>390%+</b><span class="ntile-label">engagement growth</span><span class="ntile-src">KME.Digital</span></a></li>
-      <li><a class="ntile" href="kme-digital.html#results"><b>900%+</b><span class="ntile-label">link click growth</span><span class="ntile-src">KME.Digital</span></a></li>
+      <li><a class="ntile" href="kme-digital.html#results"><b>60%+</b><span class="ntile-label">impression growth</span><span class="ntile-src">KME.Digital</span></a></li>
       <li><a class="ntile" href="kme-digital.html#results"><b>230%+</b><span class="ntile-label">audience growth</span><span class="ntile-src">KME.Digital</span></a></li>
       <li><a class="ntile" href="jmu-akpsi.html"><b>176K+</b><span class="ntile-label">Instagram views in 90 days</span><span class="ntile-src">JMU Alpha Kappa Psi</span></a></li>
       <li><a class="ntile" href="jmu-akpsi.html"><b>325%+</b><span class="ntile-label">Instagram view growth</span><span class="ntile-src">JMU Alpha Kappa Psi</span></a></li>
@@ -407,7 +407,7 @@ cat <<'EOF'
     <h2 class="results-title" id="results-title">Featured Client Results</h2>
     <ul class="fr-grid">
       <li><b>390%+</b><span>engagement growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
-      <li><b>900%+</b><span>link click growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
+      <li><b>60%+</b><span>impression growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
       <li><b>230%+</b><span>audience growth</span><small>B2B data company, Jun–Oct 2026 vs. prior 4 months</small></li>
       <li><b>11%+</b><span>LinkedIn engagement rate</span><small>B2B data company and mental health practice, 2026</small></li>
     </ul>

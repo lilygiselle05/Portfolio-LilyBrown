@@ -321,7 +321,7 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
   line-height: 1;
   margin: 0 0 -.22em -.15em; /* rests on top of "BROWN"; only the "y" tail dips in */
 }
-.intro-name .halo { --hw: .035em; }
+.intro-name .halo { --hw: .025em; }
 .intro-last {
   font-weight: 800; text-transform: uppercase;
   font-size: clamp(60px, 10.6vw, 146px);
@@ -345,6 +345,23 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
 }
 .photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 80%; }
 .intro-photo { align-self: center; margin-top: clamp(0px, 1.8vw, 26px); }
+
+/* Home opens with the intro block centered on screen: the section fills the space under the
+   nav, and the type and photo scale with the screen height so the whole block fits. */
+@media (min-width: 861px) {
+  .home-intro {
+    min-height: calc(100svh - var(--nav-h));
+    display: flex; flex-direction: column; justify-content: center;
+    padding-block: clamp(16px, 3vh, 36px);
+  }
+  .home-intro .intro { width: 100%; max-width: min(1071px, 150vh); }
+  .intro-name .script { font-size: clamp(80px, min(16vw, 21vh), 220px); }
+  .intro-last { font-size: clamp(56px, min(10.6vw, 13.6vh), 146px); }
+  .intro-bio { font-size: clamp(14px, min(1.6vw, 2.35vh), 21px); }
+  .intro-card { padding-block: clamp(16px, 3vh, 32px) clamp(18px, 3.6vh, 48px); }
+  .intro-photo { margin-top: 0; max-height: calc(100svh - var(--nav-h) - 12vh); width: auto; justify-self: end; }
+  .home-intro .btn-row { margin-top: clamp(14px, 2.2vh, 26px); }
+}
 
 /* ---------- Section cards (Home + My Work) ---------- */
 .explore {

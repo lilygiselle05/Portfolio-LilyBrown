@@ -284,9 +284,8 @@
       if (ar) b.style.setProperty('--ar', ar);
       b.setAttribute('aria-label', `Show ${slide.dataset.title || `piece ${i + 1}`}`);
       const t = document.createElement('img');
-      t.src = slide.dataset.thumb || mediaSrc(slide);
       t.alt = '';
-      t.loading = 'lazy';
+      t.dataset.src = slide.dataset.thumb || mediaSrc(slide); // loaded after the main pictures (below)
       b.appendChild(t);
       watchMedia(t, b);
       if (slide.classList.contains('is-video')) b.classList.add('is-video');
@@ -295,6 +294,16 @@
       return b;
     });
     meta.append(count, thumbs);
+    // Thumbnails start loading only after the page (and the slides in view) have finished,
+    // so they never hold up the main pictures or the loading screen.
+    const startThumbs = () => thumbBtns.forEach((b) => {
+      const t = b.querySelector('img[data-src]');
+      if (!t) return;
+      t.src = t.dataset.src;
+      t.removeAttribute('data-src');
+    });
+    if (document.readyState === 'complete') startThumbs();
+    else window.addEventListener('load', startThumbs, { once: true });
     (caption || root).after(meta);
 
     function pauseVideo() {
