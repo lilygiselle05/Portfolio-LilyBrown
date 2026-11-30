@@ -178,6 +178,13 @@
       "tools": "Adobe Photoshop, Canva"
     },
     {
+      "slug": "raiders-meet-up",
+      "title": "Raiders Meet Up",
+      "desc": "Social graphic reporting the cadets' third-place finish in a mixed competition, set in gold over an action photo.",
+      "kicker": "Massanutten Academy",
+      "tools": "Canva"
+    },
+    {
       "slug": "kme-millennial-vs-gen-z",
       "title": "Millennial vs. Gen Z Graphic",
       "desc": "Social graphic for the agency's own feed that borrows a popular meme format to contrast two marketing teams' pitches.",
@@ -464,13 +471,6 @@
       "title": "Sticker Shop | More Listings",
       "desc": "A second page of sticker designs from the shop.",
       "kicker": "My Sticker Shop"
-    },
-    {
-      "slug": "raiders-meet-up",
-      "title": "Raiders Meet Up",
-      "desc": "Social graphic reporting the cadets' third-place finish in a mixed competition, set in gold over an action photo.",
-      "kicker": "Massanutten Academy",
-      "tools": "Canva"
     }
   ],
   "mercy": [

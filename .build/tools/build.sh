@@ -20,12 +20,12 @@ cat <<EOF
 <meta property="og:description" content="$2">
 <meta property="og:type" content="website">
 <!-- Link-preview cover (full address so previews work in texts, LinkedIn and email) -->
-<meta property="og:image" content="https://lilybrown.xyz/images/og-cover.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/lilygiselle05/Portfolio-LilyBrown/main/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lily Brown Portfolio: Digital Marketing, Content Strategy, Social Media">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://lilybrown.xyz/images/og-cover.jpg">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/lilygiselle05/Portfolio-LilyBrown/main/images/og-cover.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
