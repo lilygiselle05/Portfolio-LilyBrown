@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lily Brown Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Pinyon+Script&display=swap">
+<style>
+  /* One US Letter page in the portfolio palette */
+  :root {
+    --brown: #381305;
+    --white: #fffef8;
+    --cream: #faf4e6;
+    --pink: #f599b7;
+    --tan: #beb5a2;
+    --display: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --script: "Pinyon Script", "Snell Roundhand", cursive;
+  }
+  @page { size: 8.5in 11in; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: var(--display); color: var(--brown); background: #fff; }
+  p, ul, h1, h2, h3 { margin: 0; }
+
+  .page {
+    width: 8.5in; height: 11in; overflow: hidden;
+    display: flex; flex-direction: column;
+    background: var(--cream);
+  }
+
+  /* Header */
+  .head {
+    background: var(--brown); color: var(--cream);
+    padding: 0.26in 0.42in 0.2in;
+    display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 0.2in;
+  }
+  .name { display: block; line-height: 0.9; white-space: nowrap; }
+  .name span { display: inline; }
+  .name .script { font-family: var(--script); font-weight: 400; font-size: 46pt; color: var(--pink); }
+  .name .last { font-weight: 800; font-size: 40pt; letter-spacing: -0.045em; text-transform: uppercase; }
+  .tagline { margin-top: 12pt; font-size: 10.5pt; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pink); }
+  .edu { text-align: right; font-size: 9pt; line-height: 1.4; }
+  .edu .label { font-size: 7.5pt; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pink); }
+  .edu b { font-weight: 700; }
+
+  /* Highlights strip */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; padding: 0.14in 0.42in 0; }
+  .stat { background: var(--brown); color: var(--cream); padding: 5pt 8pt 6pt; }
+  .stat b { display: block; font-weight: 800; font-size: 15pt; letter-spacing: -0.03em; line-height: 1; color: var(--pink); }
+  .stat span { display: block; margin-top: 2pt; font-size: 6.6pt; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.2; }
+
+  /* Body */
+  .body { flex: 1; padding: 0.08in 0.42in 0.1in; }
+  h2 {
+    display: flex; align-items: center; gap: 7pt;
+    margin-top: 14pt; margin-bottom: 5pt;
+    font-weight: 800; font-size: 11pt; letter-spacing: -0.01em; text-transform: uppercase;
+  }
+  h2::after { content: ""; flex: 1; height: 2pt; background: var(--pink); }
+  .summary { font-size: 9.3pt; line-height: 1.5; }
+  .summary b { font-weight: 700; }
+
+  .role { margin-top: 8pt; }
+  .role-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .role-name { font-size: 9.9pt; line-height: 1.3; }
+  .role-name b { font-weight: 800; }
+  .role-name i { font-style: italic; font-weight: 500; }
+  .role-name .sep { color: var(--tan); margin: 0 3pt; }
+  .dates { flex: none; font-size: 8.8pt; font-weight: 700; white-space: nowrap; }
+  ul { padding-left: 11pt; margin-top: 2pt; }
+  li { font-size: 9pt; line-height: 1.5; }
+  li::marker { color: var(--pink); }
+  li b { font-weight: 700; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+  .certs { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr; gap: 0.5pt; }
+  .certs li { display: flex; justify-content: space-between; gap: 6pt; }
+  .skills { list-style: none; padding: 0; }
+  .skills li { margin-top: 1pt; }
+  .skills li b { font-weight: 800; }
+
+  /* Footer */
+  .foot {
+    background: var(--brown); color: var(--cream);
+    padding: 0.13in 0.42in 0.15in;
+    display: flex; justify-content: space-between; align-items: center; gap: 12pt;
+    font-size: 9pt;
+  }
+  .foot .label { font-size: 7.5pt; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pink); margin-right: 5pt; }
+  .foot a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="head">
+    <div>
+      <h1 class="name"><span class="script">Lily&nbsp;</span><span class="last">Brown</span></h1>
+      <p class="tagline">Digital Marketing | Marketing Strategy</p>
+    </div>
+    <div class="edu">
+      <p class="label">Education</p>
+      <p><b>James Madison University</b> | May 2027</p>
+      <p>Bachelor of Business Administration, Marketing</p>
+      <p><b>Concentration:</b> Digital Marketing · <b>GPA:</b> 3.3/4.0</p>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Highlights">
+    <div class="stat"><b>390%+</b><span>client engagement growth</span></div>
+    <div class="stat"><b>176K+</b><span>chapter Instagram views</span></div>
+    <div class="stat"><b>20,000+</b><span>students reached with campus marketing</span></div>
+    <div class="stat"><b>7–10</b><span>agency clients supported</span></div>
+  </section>
+
+  <main class="body">
+    <h2>Summary</h2>
+    <p class="summary">Marketing student and social media intern at a digital marketing agency, creating content for 7–10 clients, scheduling posts, monitoring engagement and supporting performance reporting. Brings organized, detail-oriented coordination experience from event planning and customer-facing roles, ready to support a social and influencer-focused team.</p>
+
+    <h2>Work Experience</h2>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>KME.digital</b><span class="sep">|</span>Alexandria, VA<span class="sep">|</span><i>Social Media Intern</i></p>
+        <p class="dates">May 2026 – Present</p>
+      </div>
+      <ul>
+        <li>Create social media content for 7–10 agency clients across restaurants and hospitality, health and wellness, home services and B2B</li>
+        <li>Design graphics and edit short-form video in Canva, CapCut and Adobe After Effects, following each brand's voice and guidelines</li>
+        <li>Supported client accounts reaching up to 390%+ engagement growth, 900%+ link-click growth and 230%+ audience growth</li>
+        <li>Schedule and publish posts across client channels, monitoring engagement and supporting content calendars and client reporting</li>
+      </ul>
+    </div>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Student Leadership and Involvement, JMU</b><span class="sep">|</span>Harrisonburg, VA<span class="sep">|</span><i>Program Assistant</i></p>
+        <p class="dates">Aug 2025 – Present</p>
+      </div>
+      <ul>
+        <li>Facilitate JMU Student Organization Night for 350+ organizations and 6,000+ attendees</li>
+        <li>Design social posts, flyers and digital signage in Adobe Illustrator and Canva to promote resources to 20,000+ students</li>
+        <li>Oversee front desk operations, providing customer service to 2,000+ students and professional staff</li>
+      </ul>
+    </div>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Ford's Fish Shack</b><span class="sep">|</span>Leesburg, VA<span class="sep">|</span><i>Server</i></p>
+        <p class="dates">May 2025 – Present</p>
+      </div>
+      <ul>
+        <li>Serve 100+ guests per shift while balancing 5+ tables at once in a fast-paced environment</li>
+        <li>Boost sales by upselling featured menu items, maintaining a 22% tip average</li>
+      </ul>
+    </div>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Nautical Bowls</b><span class="sep">|</span>Leesburg, VA<span class="sep">|</span><i>Shift Lead</i></p>
+        <p class="dates">Nov 2023 – May 2025</p>
+      </div>
+      <ul>
+        <li>Trained and supervised new employees; managed inventory, register operations and high-volume catering orders</li>
+      </ul>
+    </div>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Nova Internal Medicine and Pediatrics</b><span class="sep">|</span>Arlington, VA<span class="sep">|</span><i>Office Assistant Intern</i></p>
+        <p class="dates">May 2023 – Aug 2023</p>
+      </div>
+      <ul>
+        <li>Digitized records for 200+ patients; managed check-in, patient inquiries and appointment scheduling</li>
+      </ul>
+    </div>
+
+    <h2>Leadership &amp; Involvement</h2>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Alpha Kappa Psi</b> Business Fraternity<span class="sep">|</span><i>Marketing Committee; Event Planning Committee</i></p>
+        <p class="dates">May 2024 – Present</p>
+      </div>
+      <ul>
+        <li>Supported the creation of social media assets to grow the chapter Instagram to 176K+ views (+325%) and 21K+ viewers (+260%)</li>
+        <li>Organize business panels and fundraising events; take part in resume workshops, mock interviews and community outreach</li>
+      </ul>
+    </div>
+    <div class="role">
+      <div class="role-top">
+        <p class="role-name"><b>Alpha Delta Pi</b> Sorority<span class="sep">|</span><i>Member</i></p>
+        <p class="dates">Sep 2023 – Present</p>
+      </div>
+      <ul>
+        <li>Plan social media initiatives and events with chapter leadership; support Ronald McDonald House Charities fundraising</li>
+      </ul>
+    </div>
+
+    <div class="two">
+      <div>
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li><span>Adobe Certified Professional, Visual Design</span><span>2026</span></li>
+          <li><span>HubSpot Digital Marketing</span><span>2026</span></li>
+          <li><span>HubSpot Social Media</span><span>2026</span></li>
+          <li><span>HubSpot Email Marketing</span><span>2026</span></li>
+          <li><span>Canva Graphic Design Essentials</span><span>2026</span></li>
+          <li><span>Canva Marketing with Canva</span><span>2026</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li><b>Design:</b> Adobe After Effects, Illustrator, InDesign, Photoshop, Canva, CapCut, Figma, ReadyMag</li>
+          <li><b>Technical:</b> Microsoft Excel, Microsoft Office Suite, SQL</li>
+          <li><b>Strengths:</b> Content Creation, Event Coordination, Organization, Time Management, Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p><span class="label">Email</span><a href="mailto:lilygiselle05@gmail.com">lilygiselle05@gmail.com</a></p>
+    <p><span class="label">LinkedIn</span><a href="https://linkedin.com/in/lily-brown-34a058336">linkedin.com/in/lily-brown-34a058336</a></p>
+    <p><span class="label">Portfolio</span><a href="https://lilybrown.xyz">lilybrown.xyz</a></p>
+  </footer>
+</div>
+</body>
+</html>

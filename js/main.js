@@ -1,0 +1,369 @@
+(() => {
+  const html = document.documentElement;
+
+  /* ---------- Loading screen: stays at least ~1.2s, then fades once the page has loaded ---------- */
+  if (html.classList.contains('intro')) {
+    const shownAt = performance.now();
+    const finish = () => {
+      const wait = Math.max(0, 1200 - (performance.now() - shownAt));
+      setTimeout(() => {
+        html.classList.add('intro-done');
+        setTimeout(() => html.classList.remove('intro', 'intro-done'), 600);
+      }, wait);
+    };
+    if (document.readyState === 'complete') finish();
+    else window.addEventListener('load', finish, { once: true });
+  }
+
+  /* ---------- Page transitions for browsers without built-in ones ---------- */
+  if (html.classList.contains('no-vt') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href]');
+      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (a.target && a.target !== '_self') return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || !/\.html$/.test(url.pathname)) return;
+      if (url.pathname === location.pathname) return;
+      e.preventDefault();
+      html.classList.add('is-leaving');
+      setTimeout(() => { location.href = url.href; }, 180);
+    });
+    // Coming back with the Back button restores the page fully visible
+    window.addEventListener('pageshow', () => html.classList.remove('is-leaving'));
+  }
+
+  /* ---------- Nav: mobile menu ---------- */
+  const nav = document.querySelector('.nav');
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.getElementById('nav-links');
+
+  const setMenu = (open) => {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  };
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+
+  /* ---------- Nav: "My Work" dropdown ---------- */
+  document.querySelectorAll('.nav-item.has-menu').forEach((item) => {
+    const btn = item.querySelector('.submenu-toggle');
+    const setOpen = (open) => {
+      item.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    };
+    btn.addEventListener('click', () => setOpen(!item.classList.contains('is-open')));
+    document.addEventListener('click', (e) => { if (!item.contains(e.target)) setOpen(false); });
+    item.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && item.classList.contains('is-open')) { setOpen(false); btn.focus(); e.stopPropagation(); }
+    });
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+  /* ---------- Section cards: the whole card opens its page ---------- */
+  document.querySelectorAll('.ecard, .xcard').forEach((card) => {
+    const link = card.querySelector('a[href]');
+    if (!link) return;
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a') || String(window.getSelection())) return;
+      link.click();
+    });
+  });
+
+  /* ---------- Contact: copy email ---------- */
+  const copyBtn = document.querySelector('.copy-email');
+  if (copyBtn) {
+    const label = copyBtn.textContent;
+    const mailLink = document.querySelector('a[href^="mailto:"]');
+    const email = mailLink ? mailLink.getAttribute('href').replace(/^mailto:/, '') : '';
+    let timer;
+    copyBtn.addEventListener('click', async () => {
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(email);
+        copied = true;
+      } catch (err) {
+        const ta = document.createElement('textarea');
+        ta.value = email;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+        document.body.appendChild(ta);
+        ta.select();
+        try { copied = document.execCommand('copy'); } catch (e) { copied = false; }
+        ta.remove();
+      }
+      // If copying is blocked, show the address so it can be copied by hand
+      copyBtn.textContent = copied ? 'Copied!' : email;
+      clearTimeout(timer);
+      timer = setTimeout(() => { copyBtn.textContent = label; }, copied ? 2200 : 6000);
+    });
+  }
+
+  /* ---------- Carousels (center slide + two on each side) ---------- */
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Slides start without image/video sources; they load when they come near the center.
+  const loadSlide = (slide) => {
+    const media = slide.querySelector('img[data-src], video[data-src]');
+    if (!media) return;
+    if (media.tagName === 'VIDEO') {
+      if (media.dataset.poster) media.poster = media.dataset.poster;
+      media.src = media.dataset.src;
+    } else {
+      media.src = media.dataset.src;
+    }
+    media.removeAttribute('data-src');
+  };
+  const mediaSrc = (slide) => {
+    const m = slide.querySelector('img, video');
+    return m ? (m.getAttribute('src') || m.dataset.src) : '';
+  };
+
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  const lbVideo = document.getElementById('lb-video');
+  const lbTitle = document.getElementById('lb-title');
+  const lbKicker = document.getElementById('lb-kicker');
+  const lbTools = document.getElementById('lb-tools');
+  const lbDesc = document.getElementById('lb-desc');
+  const lbCount = document.getElementById('lb-count');
+  const lbLink = document.getElementById('lb-link');
+  let lbCarousel = null;
+
+  const showInLightbox = () => {
+    const slide = lbCarousel.slides[lbCarousel.active];
+    const isVideo = slide.classList.contains('is-video');
+    lbImg.hidden = isVideo;
+    lbVideo.hidden = !isVideo;
+    if (isVideo) {
+      const v = slide.querySelector('video');
+      lbVideo.poster = v.dataset.poster || v.poster || '';
+      lbVideo.src = mediaSrc(slide);
+      lbVideo.play().catch(() => {});
+      lbImg.removeAttribute('src');
+    } else {
+      lbVideo.pause();
+      lbVideo.removeAttribute('src');
+      lbImg.src = mediaSrc(slide);
+      lbImg.alt = slide.dataset.title || '';
+    }
+    lbTitle.textContent = slide.dataset.title || '';
+    lbDesc.textContent = slide.dataset.desc || '';
+    if (lbKicker) { lbKicker.textContent = slide.dataset.kicker || ''; lbKicker.hidden = !slide.dataset.kicker; }
+    if (lbTools) { lbTools.textContent = slide.dataset.tools ? `Made with ${slide.dataset.tools}` : ''; lbTools.hidden = !slide.dataset.tools; }
+    lbCount.textContent = `${lbCarousel.active + 1} / ${lbCarousel.slides.length}`;
+    lbLink.hidden = !slide.dataset.link;
+    if (slide.dataset.link) {
+      lbLink.querySelector('a').href = slide.dataset.link;
+      lbLink.querySelector('a').textContent = slide.dataset.linkLabel || 'Open';
+    }
+  };
+  const openLightbox = (carousel) => {
+    if (!lightbox) return;
+    lbCarousel = carousel;
+    carousel.pauseVideo();
+    showInLightbox();
+    if (typeof lightbox.showModal === 'function') lightbox.showModal();
+  };
+  const stepLightbox = (dir) => {
+    if (!lbCarousel) return;
+    lbCarousel.go(lbCarousel.active + dir);
+    showInLightbox();
+  };
+  if (lightbox) {
+    lightbox.querySelector('.lb-close').addEventListener('click', () => lightbox.close());
+    lightbox.querySelector('.lb-prev').addEventListener('click', () => stepLightbox(-1));
+    lightbox.querySelector('.lb-next').addEventListener('click', () => stepLightbox(1));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+    lightbox.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+    lightbox.addEventListener('close', () => {
+      lbVideo.pause();
+      if (lbCarousel) lbCarousel.render();
+    });
+  }
+
+  // Side slides are shown smaller. Frames have different widths (each keeps its piece's shape),
+  // so positions are worked out from the real widths: the first neighbor tucks slightly behind
+  // the center frame, and the next ones sit with a small gap.
+  const SIDE_SCALE = 0.82;
+  const TUCK = 0.13; // overlap between the center frame and its neighbors, as a share of the box width
+  const GAP = 0.05;  // gap between side frames, same units
+
+  document.querySelectorAll('[data-carousel]').forEach((root) => {
+    const slides = [...root.querySelectorAll('.slide')];
+    const n = slides.length;
+    const caption = root.nextElementSibling && root.nextElementSibling.classList.contains('car-caption')
+      ? root.nextElementSibling : null;
+    const capTitle = caption && caption.querySelector('.car-title');
+    const capDesc = caption && caption.querySelector('.car-desc');
+    const capKicker = caption && caption.querySelector('.car-kicker');
+    const capTools = caption && caption.querySelector('.car-tools');
+    const capLinkWrap = caption && caption.querySelector('.car-link');
+    const capLink = capLinkWrap && capLinkWrap.querySelector('a');
+    const api = { slides, active: Math.min(Number(root.dataset.start) || 0, n - 1), go, render, pauseVideo };
+
+    // Counter ("3 / 27") and a scrolling thumbnail row to jump straight to any piece
+    const meta = document.createElement('div');
+    meta.className = 'car-meta';
+    const count = document.createElement('p');
+    count.className = 'car-count';
+    const thumbs = document.createElement('div');
+    thumbs.className = 'car-thumbs';
+    thumbs.setAttribute('role', 'group');
+    thumbs.setAttribute('aria-label', 'Jump to a piece');
+    const thumbBtns = slides.map((slide, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'car-thumb';
+      const ar = slide.style.getPropertyValue('--ar');
+      if (ar) b.style.setProperty('--ar', ar);
+      b.setAttribute('aria-label', `Show ${slide.dataset.title || `piece ${i + 1}`}`);
+      const t = document.createElement('img');
+      t.src = slide.dataset.thumb || mediaSrc(slide);
+      t.alt = '';
+      t.loading = 'lazy';
+      b.appendChild(t);
+      if (slide.classList.contains('is-video')) b.classList.add('is-video');
+      b.addEventListener('click', () => go(i));
+      thumbs.appendChild(b);
+      return b;
+    });
+    meta.append(count, thumbs);
+    (caption || root).after(meta);
+
+    function pauseVideo() {
+      slides.forEach((s) => { const v = s.querySelector('video'); if (v) v.pause(); });
+    }
+
+    // A hidden probe reports the box width (--w) in pixels at the current screen size
+    const probe = document.createElement('span');
+    probe.className = 'car-probe';
+    probe.setAttribute('aria-hidden', 'true');
+    root.appendChild(probe);
+
+    // Center positions (px) for the frames up to 3 places to each side of the active one
+    function layout() {
+      const box = probe.offsetWidth || 300;
+      const width = (i) => slides[i].offsetWidth; // border included, transform not
+      const pos = { 0: 0 };
+      [1, -1].forEach((dir) => {
+        let prev = api.active;
+        let x = 0;
+        for (let k = 1; k <= 3; k++) {
+          const i = (((api.active + dir * k) % n) + n) % n;
+          const prevHalf = width(prev) * (k === 1 ? 1 : SIDE_SCALE) / 2;
+          const half = width(i) * SIDE_SCALE / 2;
+          x += prevHalf + half + (k === 1 ? -TUCK * box : GAP * box);
+          pos[dir * k] = dir * x;
+          prev = i;
+        }
+      });
+      return pos;
+    }
+
+    function render() {
+      const pos = layout();
+      slides.forEach((slide, i) => {
+        let d = i - api.active;
+        if (d > n / 2) d -= n;
+        if (d < -n / 2) d += n;
+        const dist = Math.abs(d);
+        if (dist <= 3) loadSlide(slide);
+        const x = dist <= 3 ? pos[d] : Math.sign(d) * (Math.abs(pos[3]) + probe.offsetWidth);
+        slide.style.setProperty('--tx', `${Math.round(x)}px`);
+        slide.style.setProperty('--s', dist === 0 ? 1 : SIDE_SCALE);
+        slide.style.zIndex = String(10 - dist);
+        slide.classList.toggle('is-active', dist === 0);
+        slide.classList.toggle('is-hidden', dist > 2);
+        slide.tabIndex = dist === 0 ? 0 : -1;
+        const label = slide.dataset.title || 'work sample';
+        slide.setAttribute('aria-label', dist === 0 ? `View larger: ${label}` : `Show ${label}`);
+        const v = slide.querySelector('video');
+        if (v) {
+          if (dist === 0 && !reduceMotion && !(lightbox && lightbox.open)) v.play().catch(() => {});
+          else v.pause();
+        }
+      });
+      thumbBtns.forEach((b, i) => {
+        b.classList.toggle('is-active', i === api.active);
+        if (i === api.active) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+      // Keep the current thumbnail in view inside the row (without scrolling the page)
+      const tb = thumbBtns[api.active];
+      if (tb && thumbs.scrollWidth > thumbs.clientWidth) {
+        const target = tb.offsetLeft - (thumbs.clientWidth - tb.offsetWidth) / 2;
+        thumbs.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
+      }
+      count.textContent = `${api.active + 1} / ${n}`;
+      const s = slides[api.active];
+      if (capTitle) capTitle.textContent = s.dataset.title || '';
+      if (capDesc) capDesc.textContent = s.dataset.desc || '';
+      if (capKicker) { capKicker.textContent = s.dataset.kicker || ''; capKicker.hidden = !s.dataset.kicker; }
+      if (capTools) { capTools.textContent = s.dataset.tools ? `Made with ${s.dataset.tools}` : ''; capTools.hidden = !s.dataset.tools; }
+      if (capLinkWrap) {
+        capLinkWrap.hidden = !s.dataset.link;
+        if (s.dataset.link) { capLink.href = s.dataset.link; capLink.textContent = s.dataset.linkLabel || 'Open'; }
+      }
+    }
+
+    function go(i) {
+      api.active = ((i % n) + n) % n;
+      render();
+    }
+
+    root.querySelector('.car-prev').addEventListener('click', () => go(api.active - 1));
+    root.querySelector('.car-next').addEventListener('click', () => go(api.active + 1));
+
+    let swiped = false;
+    slides.forEach((slide, i) => {
+      slide.addEventListener('click', () => {
+        if (swiped) return;
+        if (i === api.active) openLightbox(api);
+        else go(i);
+      });
+    });
+
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { go(api.active - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { go(api.active + 1); e.preventDefault(); }
+    });
+
+    // Swipe / drag
+    let startX = null;
+    root.addEventListener('pointerdown', (e) => { startX = e.clientX; swiped = false; });
+    root.addEventListener('pointerup', (e) => {
+      if (startX === null) return;
+      const dx = e.clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 40) {
+        swiped = true;
+        go(api.active + (dx < 0 ? 1 : -1));
+        setTimeout(() => { swiped = false; }, 0);
+      }
+    });
+    root.addEventListener('pointercancel', () => { startX = null; });
+
+    // Links like kme-digital.html#bfc-website-launch open that piece directly
+    const openFromHash = (scroll) => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      const i = slides.findIndex((s) => s.dataset.slug === id);
+      if (i === -1) return;
+      go(i);
+      if (scroll) root.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
+    };
+    openFromHash(true);
+    window.addEventListener('hashchange', () => openFromHash(true));
+
+    // Frame sizes follow the screen width, so re-space them after a resize
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(render, 120);
+    });
+
+    render();
+  });
+})();
