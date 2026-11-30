@@ -122,6 +122,7 @@ cat <<'EOF'
       <span class="lb-kicker" id="lb-kicker"></span>
       <span class="lb-title" id="lb-title"></span>
       <span class="lb-desc" id="lb-desc"></span>
+      <span class="lb-goal" id="lb-goal" hidden></span>
       <span class="lb-tools" id="lb-tools"></span>
       <span class="lb-link" id="lb-link" hidden><a href="#" target="_blank" rel="noopener"></a></span>
     </figcaption>
@@ -422,7 +423,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous sample"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-student-life.html">JMU Student Life <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -447,7 +448,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous sample"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-akpsi.html">JMU AKPsi <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -519,7 +520,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous project"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next project"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="passion-projects.html">Passion projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -537,7 +538,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous project"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next project"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="contact.html">Contact <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -557,6 +558,7 @@ cat <<'EOF'
         <div><dt>Course</dt><dd>Digital Vector Design (MKTG 331), Spring 2026</dd></div>
         <div><dt>Team</dt><dd>Lily Brown and Lauren Bailey</dd></div>
         <div><dt>Tools</dt><dd>Adobe Illustrator, Photoshop and Canva, plus ChatGPT for early exploration</dd></div>
+        <div><dt>Goal</dt><dd>25% more in-person clothing and furniture donations over an 8-week drive</dd></div>
       </dl>
       <div class="btn-row">
         <a class="btn btn-pink" href="files/Mercy-House-Rebrand-Campaign.pdf" target="_blank" rel="noopener">Full campaign book (PDF) <svg aria-hidden="true"><use href="#i-next"/></svg></a>
@@ -705,7 +707,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous piece"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next piece"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="passion-projects.html">Passion projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -725,6 +727,7 @@ cat <<'EOF'
         <div><dt>Course</dt><dd>Integrated Marketing Communications (MKTG 384), Spring 2026</dd></div>
         <div><dt>My role</dt><dd>Media Planner on a six-person agency team, Lighthouse Solutions</dd></div>
         <div><dt>Campaign</dt><dd>"A World Below, with an Experience from Above," January–December 2027</dd></div>
+        <div><dt>Goal</dt><dd>Grow ticket sales 20% by December 31, 2027</dd></div>
       </dl>
       <div class="btn-row">
         <a class="btn btn-outline btn-on-dark" href="#book">See the campaign <svg aria-hidden="true"><use href="#i-next"/></svg></a>
@@ -745,25 +748,87 @@ cat <<'EOF'
     <p class="case-step">01</p>
     <div class="case-body">
       <h2 id="s1">The challenge</h2>
-      <p>Shenandoah Caverns has distinctive attractions but weak differentiation. Our plan repositions it as a <b>unique, must-visit day trip</b> for the growing number of travelers looking for <b>regional, educational, drive-to experiences</b>.</p>
-      <div class="case-cols">
-        <div>
-          <h3>Primary audience</h3>
-          <p><b>Urban Family Nature Escapists:</b> parents 25–45 with kids, within a 2–3 hour drive, looking for affordable and educational family time.</p>
-        </div>
-        <div>
-          <h3>Secondary audience</h3>
-          <p><b>Educated, Nature-Oriented Adults:</b> ages 30–60 within a 3–4 hour drive, drawn to authentic, scenic and educational getaways.</p>
-        </div>
-      </div>
+      <p>Shenandoah Caverns has distinctive attractions but <b>limited awareness and weak differentiation</b>. Many travelers assume every cave is the same, and its closest rival, <b>Luray Caverns</b>, is the largest cavern system in the eastern U.S. with more than 500,000 visitors a year. The opportunity: the growing number of travelers looking for <b>regional, educational, drive-to experiences</b>.</p>
     </div>
   </section>
 
   <section class="case-section wrap" aria-labelledby="s2">
     <p class="case-step">02</p>
     <div class="case-body">
-      <h2 id="s2">The media plan</h2>
+      <h2 id="s2">Research and audience insight</h2>
+      <p>We reviewed one direct and four indirect competitors (Luray Caverns, Skyline Caverns, Massanutten Resort, Bryce Resort and Shenandoah National Park), mined Google, TripAdvisor and Yelp reviews, and ran a SWOT analysis.</p>
+      <div class="case-cols">
+        <div>
+          <h3>What we found</h3>
+          <ul>
+            <li>Visitors praised the formations, the family-friendly feel and the accessibility, but some felt the tour was short for the price.</li>
+            <li>Its real differentiators were underused: the only caverns with an elevator, multiple attractions in one visit, women-owned, and right off I-81.</li>
+            <li>Social presence was thin, though seasonal posts and short-form video drew the most engagement.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Who we targeted</h3>
+          <ul>
+            <li><b>Primary: Urban Family Nature Escapists.</b> Parents 25–45 with kids 6–17, within a 2–3 hour drive.</li>
+            <li><b>Secondary: Educated, Nature-Oriented Adults.</b> Ages 30–60, within a 3–4 hour drive, seeking authentic getaways.</li>
+          </ul>
+        </div>
+      </div>
+      <blockquote class="case-quote">
+        <p>I'm looking for something to break up my weekend and make memories with my family away from the city.</p>
+        <footer>"Busy Bridget," 42, Fairfax, VA: our primary persona</footer>
+      </blockquote>
+      <p class="case-note"><b>The insight:</b> parents like Bridget want screen-free, educational time together within a short drive, but feel overwhelmed choosing between look-alike attractions. Standing out meant selling the whole day, not just a cave tour.</p>
+    </div>
+  </section>
+
+  <section class="case-section wrap" aria-labelledby="s3">
+    <p class="case-step">03</p>
+    <div class="case-body">
+      <h2 id="s3">Strategy</h2>
+      <blockquote class="case-quote">
+        <p>For urban nature escapists with children and educated adults seeking authentic, regional experiences, Shenandoah Caverns is the destination that delivers meaningful underground exploration and education, combining guided tours, elevator accessibility and American Celebration on Parade into one inclusive, multi-attraction visit.</p>
+        <footer>Positioning statement</footer>
+      </blockquote>
+      <p>Our theme, <b>"A World Below, with an Experience from Above,"</b> leads with the caverns, the brand's biggest draw, while pulling in the parade floats and events that set it apart from competitors. It gives every channel one consistent line to build from.</p>
+      <ul class="chips" aria-label="Differentiators">
+        <li>Elevator accessible</li><li>Multiple attractions, one visit</li><li>Educational</li><li>Women-owned</li><li>Off I-81</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="case-section wrap" aria-labelledby="s4">
+    <p class="case-step">04</p>
+    <div class="case-body">
+      <h2 id="s4">Objectives and KPIs</h2>
+      <p>The business goal is <b>20% more ticket sales</b>. We broke it into communication objectives for each stage of the customer journey, each with the metrics that would prove it.</p>
+      <div class="table-scroll">
+        <table class="kpi kpi-stages">
+          <thead><tr><th scope="col">Stage</th><th scope="col">Target</th><th scope="col">How we'd measure it</th></tr></thead>
+          <tbody>
+            <tr><td>Awareness</td><td>+40%</td><td>Reach, impressions, video views, brand recall</td></tr>
+            <tr><td>Interest</td><td>+40%</td><td>Engagement rate, shares, event page visits</td></tr>
+            <tr><td>Desire</td><td>+40%</td><td>Website visits, return visitors, intent to visit, saves</td></tr>
+            <tr><td>Action</td><td>+20%</td><td>Ticket sales, attendance, email click-through</td></tr>
+            <tr><td>Repeat visits</td><td>+15–20%</td><td>Repeat purchases, loyalty participation, post-visit engagement</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section wrap" aria-labelledby="s5">
+    <p class="case-step">05</p>
+    <div class="case-body">
+      <h2 id="s5">The media plan: my role</h2>
       <p>As Media Planner, I helped map each channel to a stage of the customer journey and split the <b>$50,000 budget</b> across five channels.</p>
+      <ul class="channel-list" aria-label="What each channel does">
+        <li><b>Digital &amp; search</b><span>SEO, geo-targeted display, travel-site placements and retargeting to reach families while they plan trips</span></li>
+        <li><b>Social media</b><span>Paid Instagram and Facebook, influencer visits and seasonal stories to build desire and bring visitors back</span></li>
+        <li><b>Events &amp; promo</b><span>A mobile gemstone-sluice pop-up, the Parade After Dark event and collectible rewards to drive visits now</span></li>
+        <li><b>PR &amp; sponsorships</b><span>A "Hidden Gem of Virginia" earned media push, hosted media visits and STEM library partnerships for credibility</span></li>
+        <li><b>Print &amp; out-of-home</b><span>I-81 billboards and direct mail to catch drive-through travelers</span></li>
+      </ul>
       <ul class="bars case-bars" aria-label="Budget by channel">
         <li><span class="bar-label">Events &amp; promotion</span><span class="bar"><i style="width:100%"></i></span><b>$12.5K</b></li>
         <li><span class="bar-label">Digital marketing</span><span class="bar"><i style="width:80%"></i></span><b>$10K</b></li>
@@ -774,16 +839,24 @@ cat <<'EOF'
     </div>
   </section>
 
-  <section class="case-section wrap" aria-labelledby="s3">
-    <p class="case-step">03</p>
+  <section class="case-section wrap" aria-labelledby="s6">
+    <p class="case-step">06</p>
     <div class="case-body">
-      <h2 id="s3">The creative</h2>
+      <h2 id="s6">The creative</h2>
       <p>We rebuilt the brand with a <b>new brand board</b>, then designed campaign pieces including an <b>event newsletter</b>, an <b>After Dark event wristband</b>, social posts, billboards and direct mail.</p>
       <div class="case-trio">
         <img src="images/work/shenandoah-brand-board.jpg" alt="Shenandoah Caverns brand board" loading="lazy">
         <img src="images/work/shenandoah-newsletter.jpg" alt="Shenandoah Caverns November event newsletter" loading="lazy">
         <img src="images/work/shenandoah-after-dark-ticket.jpg" alt="After Dark event wristband" loading="lazy">
       </div>
+    </div>
+  </section>
+
+  <section class="case-section wrap" aria-labelledby="s7">
+    <p class="case-step">07</p>
+    <div class="case-body">
+      <h2 id="s7">Measuring success</h2>
+      <p>Every channel ties back to <b>ticket sales, attendance and revenue</b>. We planned to track results with QR and referral codes on print and event pieces, on-site ticket counts, website and search analytics, retargeting and email metrics, and review and user-generated content monitoring.</p>
     </div>
   </section>
 </article>
@@ -797,7 +870,7 @@ cat <<'EOF'
     <button class="car-btn car-prev" type="button" aria-label="Previous slide"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
     <button class="car-btn car-next" type="button" aria-label="Next slide"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
-  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="passion-projects.html">Passion projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF

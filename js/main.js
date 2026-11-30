@@ -198,6 +198,18 @@
   const lbKicker = document.getElementById('lb-kicker');
   const lbTools = document.getElementById('lb-tools');
   const lbDesc = document.getElementById('lb-desc');
+  const lbGoal = document.getElementById('lb-goal');
+  // "Goal: ..." line under a piece's description (label in bold, text set safely)
+  const setGoal = (el, goal) => {
+    if (!el) return;
+    el.replaceChildren();
+    if (goal) {
+      const label = document.createElement('b');
+      label.textContent = 'Goal: ';
+      el.append(label, goal);
+    }
+    el.hidden = !goal;
+  };
   const lbCount = document.getElementById('lb-count');
   const lbLink = document.getElementById('lb-link');
   let lbCarousel = null;
@@ -221,6 +233,7 @@
     }
     lbTitle.textContent = slide.dataset.title || '';
     lbDesc.textContent = slide.dataset.desc || '';
+    setGoal(lbGoal, slide.dataset.goal);
     if (lbKicker) { lbKicker.textContent = slide.dataset.kicker || ''; lbKicker.hidden = !slide.dataset.kicker; }
     if (lbTools) { lbTools.textContent = slide.dataset.tools ? `Made with ${slide.dataset.tools}` : ''; lbTools.hidden = !slide.dataset.tools; }
     lbCount.textContent = `${lbCarousel.active + 1} / ${lbCarousel.slides.length}`;
@@ -271,6 +284,7 @@
       ? root.nextElementSibling : null;
     const capTitle = caption && caption.querySelector('.car-title');
     const capDesc = caption && caption.querySelector('.car-desc');
+    const capGoal = caption && caption.querySelector('.car-goal');
     const capKicker = caption && caption.querySelector('.car-kicker');
     const capTools = caption && caption.querySelector('.car-tools');
     const capLinkWrap = caption && caption.querySelector('.car-link');
@@ -383,6 +397,7 @@
       const s = slides[api.active];
       if (capTitle) capTitle.textContent = s.dataset.title || '';
       if (capDesc) capDesc.textContent = s.dataset.desc || '';
+      setGoal(capGoal, s.dataset.goal);
       if (capKicker) { capKicker.textContent = s.dataset.kicker || ''; capKicker.hidden = !s.dataset.kicker; }
       if (capTools) { capTools.textContent = s.dataset.tools ? `Made with ${s.dataset.tools}` : ''; capTools.hidden = !s.dataset.tools; }
       if (capLinkWrap) {

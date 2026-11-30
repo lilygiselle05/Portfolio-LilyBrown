@@ -10,6 +10,7 @@ jq -r --arg key "$1" --rawfile dims "$D/dims.tsv" '
     + (if $it.link then " data-link=\"" + ($it.link|@html) + "\" data-link-label=\"" + ($it.link_label|@html) + "\"" else "" end)
     + (if $it.kicker then " data-kicker=\"" + ($it.kicker|@html) + "\"" else "" end)
     + (if $it.tools then " data-tools=\"" + ($it.tools|@html) + "\"" else "" end)
+    + (if $it.goal then " data-goal=\"" + ($it.goal|@html) + "\"" else "" end)
     + " data-slug=\"" + ($it.slug | gsub("/"; "-")) + "\""
     + " data-thumb=\"images/work/thumbs/" + $it.slug + ".jpg\">"
     + (if $it.video

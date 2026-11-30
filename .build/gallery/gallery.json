@@ -6,91 +6,104 @@
       "title": "Website Launch Post",
       "desc": "Animated post promoting the launch of the company's newly finished website, with the homepage shown on a tablet in front of a finished fence.",
       "kicker": "Builders Fence Company",
-      "tools": "Canva, Adobe After Effects"
+      "tools": "Canva, Adobe After Effects",
+      "goal": "Drive followers to the client's new website"
     },
     {
       "slug": "bfc-worth-the-money",
       "title": "Educational Carousel Cover",
       "desc": "Cover slide for a carousel on five fence upgrades worth the investment, set in a muted olive palette that reads calm and premium.",
       "kicker": "Builders Fence Company",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Position the company as a trusted expert and get the carousel saved"
     },
     {
       "slug": "bfc-wide-gate",
       "title": "Educational Carousel Slide 1",
       "desc": "The first tip in the carousel. A numbered card keeps every slide consistent while the project photo does the selling.",
       "kicker": "Builders Fence Company",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Turn a practical tip into a reason to consider an upgrade"
     },
     {
       "slug": "bfc-word-search",
       "title": "Word Search Post",
       "desc": "A word search graphic made to build community and social engagement by asking followers to comment the first word they spot.",
       "kicker": "Builders Fence Company",
-      "tools": "Adobe Illustrator"
+      "tools": "Adobe Illustrator",
+      "goal": "Spark comments to boost reach and community engagement"
     },
     {
       "slug": "bfc-review",
       "title": "Customer Review Graphic",
       "desc": "A five-star customer quote placed over the finished wood privacy fence, so the testimonial and the result are seen together.",
       "kicker": "Builders Fence Company",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Build trust with social proof from a real customer"
     },
     {
       "slug": "nova-asphalt-roofing",
       "title": "Roofing Education Post",
       "desc": "Checklist graphic on the benefits of asphalt roofing, built to be read in a few seconds and saved for later.",
       "kicker": "NOVA Exteriors",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Educate homeowners and earn saves for later"
     },
     {
       "slug": "nova-before",
       "title": "Before and After, Part 1",
       "desc": "Opening slide of a carousel showcasing a window project. The large label and arrow prompt followers to swipe for the finished result.",
       "kicker": "NOVA Exteriors",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Hook viewers to swipe and see the transformation"
     },
     {
       "slug": "nova-after",
       "title": "Before and After, Part 2",
       "desc": "The second half of the window project showcase, shot from the same angle so the finished exterior is easy to compare.",
       "kicker": "NOVA Exteriors",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Prove the quality of the work with a clear side-by-side result"
     },
     {
       "slug": "fds-cui-cover",
       "title": "Cybersecurity Carousel Cover",
       "desc": "Cover for a carousel on the NIST SP 800-171 security areas that protect controlled unclassified information (CUI).",
       "kicker": "Focus Data Solutions",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Reach compliance-focused businesses with a timely security topic"
     },
     {
       "slug": "fds-cui-summary",
       "title": "Cybersecurity Carousel Summary",
       "desc": "A carousel slide that breaks a dense compliance framework into five numbered points with one-line explanations.",
       "kicker": "Focus Data Solutions",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Make a dense compliance framework easy to understand"
     },
     {
       "slug": "fds-choose-your-it-problem",
       "title": "Choose Your IT Problem Graphic",
       "desc": "Cover of an engagement-focused graphic that has followers trace the line to their biggest IT headache.",
       "kicker": "Focus Data Solutions",
-      "tools": "Adobe Illustrator"
+      "tools": "Adobe Illustrator",
+      "goal": "Drive engagement by having followers pick their biggest IT pain point"
     },
     {
       "slug": "fds-faq",
       "title": "FAQ Post",
       "desc": "Answers what sets the team apart from basic IT support, paired with a candid desk photo to keep a technical topic personal.",
       "kicker": "Focus Data Solutions",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Differentiate the company from basic IT support"
     },
     {
       "slug": "fds-250th-july-4",
       "title": "250th Fourth of July",
       "desc": "Holiday graphic marking America's 250th birthday in the company's navy and magenta palette.",
       "kicker": "Focus Data Solutions",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Stay visible on a major holiday while staying on brand"
     },
     {
       "slug": "ellie-in-my-control",
@@ -98,98 +111,112 @@
       "title": "Mental Health \"In My Control\" Reel",
       "desc": "Video reel that sorts everyday worries into what you can and can't control as coffee pours over ice.",
       "kicker": "Ellie Mental Health",
-      "tools": "CapCut"
+      "tools": "CapCut",
+      "goal": "Offer a relatable coping tool that viewers want to share"
     },
     {
       "slug": "ellie-belonging",
       "title": "Community Post",
       "desc": "A gentle message for people new to the area about how long it takes to feel at home, set on a historic Old Town street.",
       "kicker": "Ellie Mental Health",
-      "tools": "Adobe Illustrator"
+      "tools": "Adobe Illustrator",
+      "goal": "Connect with newcomers to the area and make the practice feel approachable"
     },
     {
       "slug": "chamber-events-this-week",
       "title": "Events This Week Cover",
       "desc": "Carousel cover promoting a week of local events to Alexandria Chamber members and the wider community.",
       "kicker": "The Chamber ALX",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Drive attendance at the week's member events"
     },
     {
       "slug": "chamber-june-12",
       "title": "Daily Event Schedule",
       "desc": "Carousel slide listing one day's events by time, with addresses and registration details.",
       "kicker": "The Chamber ALX",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Make it easy to find and register for each event"
     },
     {
       "slug": "chamber-july-events",
       "title": "July Events Calendar",
       "desc": "Event calendar graphic highlighting the month's two signature Chamber events, with photos pinned to the dates.",
       "kicker": "The Chamber ALX",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Promote the month's two signature events early"
     },
     {
       "slug": "mj-spotlight-gracelucille",
       "title": "Seller Spotlight",
       "desc": "Graphic spotlighting seller gracelucille's shop page and favorite pieces, framed by a bold zebra border.",
       "kicker": "Madilyn James",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Spotlight sellers to grow the marketplace community"
     },
     {
       "slug": "mj-spotlight-vintage",
       "title": "Seller Spotlight",
       "desc": "Graphic designed as a lanyard badge, introducing a vintage seller through three styled looks.",
       "kicker": "Madilyn James",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Introduce a featured seller and send shoppers to their shop"
     },
     {
       "slug": "mj-handpicked",
       "title": "Handpicked Fall Edit",
       "desc": "Carousel cover with a curated fall outfit laid out in a basket under an apple tree.",
       "kicker": "Madilyn James",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Inspire fall shopping through a curated edit"
     },
     {
       "slug": "mj-fall-plans",
       "title": "Fall Mood Board",
       "desc": "Carousel cover collaging fall finds and cozy props, with a nudge to search the items in the app and save the post.",
       "kicker": "Madilyn James",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Get followers to search the items in the app and save the post"
     },
     {
       "slug": "mj-bts-quad",
       "title": "Back to School Outfit Board",
       "desc": "Carousel slide styling a relaxed first-week outfit around a picnic on the quad.",
       "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Tie listings to a back-to-school moment students relate to"
     },
     {
       "slug": "mj-bts-presentation",
       "title": "Back to School: Presentation Day",
       "desc": "Carousel slide with a polished look for presentation day, in the same scrapbook style.",
       "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Show a second outfit idea to keep followers swiping"
     },
     {
       "slug": "mj-listing-dress",
       "title": "Featured Listing",
       "desc": "Carousel slide for a dress listed in the app, styled as a pinned note on a desk.",
       "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Drive shoppers to a specific listing in the app"
     },
     {
       "slug": "raiders-meet-up",
       "title": "Raiders Meet Up",
       "desc": "Social graphic reporting the cadets' third-place finish in a mixed competition, set in gold over an action photo.",
       "kicker": "Massanutten Academy",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Celebrate the cadets' win and build school pride"
     },
     {
       "slug": "kme-millennial-vs-gen-z",
       "title": "Millennial vs. Gen Z Graphic",
       "desc": "Social graphic for the agency's own feed that borrows a popular meme format to contrast two marketing teams' pitches.",
       "kicker": "KME.Digital",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Show the agency's personality with a familiar meme format"
     }
   ],
   "sli": [
@@ -198,84 +225,97 @@
       "title": "The Club House | Welcome Back Sign",
       "desc": "Social graphic letting students know when the Clubhouse space reopens for the semester.",
       "kicker": "JMU Clubhouse",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Get students back into the Clubhouse at the start of the semester"
     },
     {
       "slug": "sli-clubhouse-hours",
       "title": "The Club House | Hours Sign",
       "desc": "Social graphic and printed poster promoting the space's new hours.",
       "kicker": "JMU Clubhouse",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Make the new hours clear online and in person"
     },
     {
       "slug": "sli-clubhouse-services",
       "title": "The Club House | Digital Signage",
       "desc": "Digital sign for TV displays across campus, showing what students can make in the Clubhouse.",
       "kicker": "JMU SLI",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Raise awareness of what students can make in the Clubhouse"
     },
     {
       "slug": "sli-print-pickup",
       "title": "The Club House | Print Pickup Sign",
       "desc": "Physical poster marking where to collect prints, with a link to the request form for extra copies.",
       "kicker": "JMU Clubhouse",
-      "tools": "Canva, plus some paint"
+      "tools": "Canva, plus some paint",
+      "goal": "Cut down on questions at the desk about where prints are"
     },
     {
       "slug": "sli-clean-brushes",
       "title": "Keep the Clubhouse Clean | Paint Brush Poster",
       "desc": "Physical poster from a three-part cleanup series. Each one gets its own illustration so the reminders don't blend into the wall.",
-      "kicker": "JMU Clubhouse"
+      "kicker": "JMU Clubhouse",
+      "goal": "Keep the shared space clean with a reminder people notice"
     },
     {
       "slug": "sli-clean-dishes",
       "title": "Keep the Clubhouse Clean | Dishes Poster",
       "desc": "Physical poster for the sink area, matched to the rest of the cleanup series.",
-      "kicker": "JMU Clubhouse"
+      "kicker": "JMU Clubhouse",
+      "goal": "Remind students to clean up at the sink"
     },
     {
       "slug": "sli-shirt-front",
       "title": "Student Life Staff Shirt | Front",
       "desc": "T-shirt mockup for a staff-wide shirt, worn as a uniform at school-wide events and used to promote them.",
       "kicker": "JMU SLI",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Give staff a recognizable uniform for campus events"
     },
     {
       "slug": "sli-shirt-back",
       "title": "Student Life Staff Shirt | Back",
       "desc": "The back of the staff shirt, with the team's values around Wilson Hall and the office's program areas below.",
       "kicker": "JMU SLI",
-      "tools": "Adobe Photoshop, Canva"
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Share the office's values and programs everywhere staff go"
     },
     {
       "slug": "sli-clean-sink",
       "title": "Keep the Clubhouse Clean | Sink Poster",
       "desc": "A firmer reminder in the cleanup series, with a drawer illustration showing where items belong.",
-      "kicker": "JMU Clubhouse"
+      "kicker": "JMU Clubhouse",
+      "goal": "Show exactly where items belong so the space stays organized"
     },
     {
       "slug": "sli-summer-mail",
       "title": "Summer Mail Pickup Flyer",
       "desc": "Physical flyer telling students where and when to collect mail over the summer.",
-      "kicker": "JMU Clubhouse"
+      "kicker": "JMU Clubhouse",
+      "goal": "Make sure students know how to get their mail over the summer"
     },
     {
       "slug": "sli-hiring",
       "title": "Now Hiring Flyer",
       "desc": "Physical recruitment flyer with the job perks on one side and a QR code to apply.",
-      "kicker": "JMU SLI"
+      "kicker": "JMU SLI",
+      "goal": "Recruit student staff with a quick way to apply"
     },
     {
       "slug": "sli-adviser-breakfast",
       "title": "Adviser Welcome Breakfast Banner",
       "desc": "Physical banner and digital sign for the breakfast welcoming JMU student organization advisers.",
-      "kicker": "JMU SLI"
+      "kicker": "JMU SLI",
+      "goal": "Welcome organization advisers and build relationships with the office"
     },
     {
       "slug": "sli-creating-community",
       "title": "Creating Community After College | Event Banner",
       "desc": "Digital signage promoting the event on TV displays around campus, with a QR code to register.",
-      "kicker": "JMU Off Campus Life"
+      "kicker": "JMU Off Campus Life",
+      "goal": "Drive registrations for the event through a QR code"
     }
   ],
   "akpsi": [
@@ -301,7 +341,8 @@
       "link": "case-mercy-house.html",
       "link_label": "Read the case study",
       "kicker": "Digital Vector Design",
-      "tools": "Adobe Illustrator, Canva, Adobe Photoshop"
+      "tools": "Adobe Illustrator, Canva, Adobe Photoshop",
+      "goal": "Give the nonprofit one cohesive brand and grow in-person donations 25%"
     },
     {
       "slug": "shenandoah/cover",
@@ -310,56 +351,64 @@
       "desc": "A $50,000, year-long campaign plan to grow ticket sales 20%, built by a six-person agency team. I served as Media Planner.",
       "tools": "Canva, Adobe Photoshop",
       "link": "case-shenandoah.html",
-      "link_label": "Read the case study"
+      "link_label": "Read the case study",
+      "goal": "Grow ticket sales 20% with a year-long integrated campaign"
     },
     {
       "slug": "mercy-house-donation-drive",
       "title": "Mercy House | Donation Drive Post",
       "desc": "Donation flyer from the rebrand campaign, using the new logo and palette to promote the annual drive.",
       "kicker": "Digital Vector Design",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Drive in-person donations for the annual drive"
     },
     {
       "slug": "shenandoah-brand-board",
       "title": "Shenandoah Caverns | Brand Board",
       "desc": "Brand guide for a Shenandoah Caverns and American Celebration on Parade rebrand, covering logos, type, an earthy palette and visual inspiration.",
       "kicker": "Integrated Marketing Communications",
-      "tools": "Adobe Illustrator, Canva"
+      "tools": "Adobe Illustrator, Canva",
+      "goal": "Give every campaign channel one consistent look"
     },
     {
       "slug": "shenandoah-newsletter",
       "title": "Shenandoah Caverns | Event Newsletter",
       "desc": "Digital newsletter from the Shenandoah Caverns plan, promoting two November events with a ticket button under each.",
       "kicker": "Integrated Marketing Communications",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Drive ticket sales for two November events"
     },
     {
       "slug": "shenandoah-after-dark-ticket",
       "title": "American Celebration on Parade | After Dark Wristband",
       "desc": "Wristband design for an after-hours event, carrying the rebrand's palette.",
       "kicker": "Integrated Marketing Communications",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Make an after-hours event feel special and on brand"
     },
     {
       "slug": "airbnb-cold",
       "title": "Airbnb | \"Cold?\" Ad Concept",
       "desc": "Ad concept where a door in a snowy forest opens onto a tropical beach, selling the escape in a single image.",
       "kicker": "Digital Vector Design",
-      "tools": "Adobe Photoshop"
+      "tools": "Adobe Photoshop",
+      "goal": "Sell the feeling of escape in a single image"
     },
     {
       "slug": "climate-reality",
       "title": "The Climate Reality Project | Awareness Poster",
       "desc": "Social graphic pairing a melting headline with one statistic about Antarctic ice loss and a direct call to act.",
       "kicker": "Digital Vector Design",
-      "tools": "Adobe Illustrator"
+      "tools": "Adobe Illustrator",
+      "goal": "Make one statistic stick and prompt people to act"
     },
     {
       "slug": "summer-fridays",
       "title": "Summer Fridays | Product Graphic",
       "desc": "Social carousel slide showing lip balm shades as glossy swatches with hand-lettered names.",
       "kicker": "Digital Vector Design",
-      "tools": "Canva"
+      "tools": "Canva",
+      "goal": "Show the full shade range at a glance"
     },
     {
       "slug": "alani-nu",
@@ -524,7 +573,8 @@
     {
       "slug": "shenandoah/cover",
       "title": "Campaign Cover",
-      "desc": "\"A World Below, with an Experience from Above\": a full-year 2027 campaign for Shenandoah Caverns and American Celebration on Parade."
+      "desc": "\"A World Below, with an Experience from Above\": a full-year 2027 campaign for Shenandoah Caverns and American Celebration on Parade.",
+      "goal": "Grow ticket sales 20% with a year-long integrated campaign"
     },
     {
       "slug": "shenandoah/goal",

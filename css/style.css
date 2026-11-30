@@ -1175,3 +1175,19 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 
 /* Where each KME result came from */
 .fr-grid small { display: block; margin-top: 2px; font-size: 12px; font-weight: 500; line-height: 1.3; opacity: .75; text-wrap: balance; }
+
+/* Case study: what each media channel does, and stage-by-stage objectives */
+.channel-list { list-style: none; padding: 0 !important; margin-top: 16px !important; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.channel-list li { margin: 0 !important; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 13px; background: var(--white); border-left: 4px solid var(--pink); }
+.channel-list b { font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; font-size: 15px; }
+.channel-list span { font-size: 15px; line-height: 1.4; }
+.channel-list + .case-bars { margin-top: 22px; }
+.kpi-stages td:last-child { font-weight: 400; }
+.kpi-stages td:nth-child(2) { font-weight: 800; color: var(--brown); white-space: nowrap; }
+@media (max-width: 720px) { .channel-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* "Goal:" line under each work sample's description */
+.car-goal { max-width: 62ch; margin-inline: auto; font-size: clamp(14px, 1.15vw, 16px); line-height: 1.4; }
+.car-goal b { font-weight: 800; color: var(--pink); text-transform: uppercase; font-size: .85em; letter-spacing: .06em; }
+.lb-goal { font-size: clamp(14px, 1.2vw, 16px); line-height: 1.4; }
+.lb-goal b { font-weight: 800; color: var(--pink); text-transform: uppercase; font-size: .85em; letter-spacing: .06em; }
