@@ -34,7 +34,7 @@
   /* Header band */
   .head {
     background: var(--brown); color: var(--white);
-    padding: 0.18in var(--side) 0.16in;
+    padding: 0.16in var(--side) 0.14in;
     display: flex; justify-content: space-between; align-items: flex-end; gap: 0.2in;
   }
   .name { font-weight: 700; font-size: 52pt; line-height: .84; letter-spacing: -0.035em; text-transform: uppercase; white-space: nowrap; }
@@ -46,16 +46,16 @@
   main { flex: 1; padding-top: 2pt; }
   h2 {
     display: flex; align-items: flex-start;
-    margin-top: 8pt; padding-left: var(--side);
+    margin-top: 6pt; padding-left: var(--side);
     font-weight: 700; font-size: 17pt; line-height: 1; letter-spacing: -0.03em; text-transform: uppercase;
   }
   h2::after { content: ""; flex: 1; height: 3pt; margin: 2.5pt 0 0 2pt; background: var(--pink); }
 
-  .bul li, .summary { font-size: 9pt; line-height: 1.55; letter-spacing: -0.01em; }
+  .bul li, .summary { font-size: 9pt; line-height: 1.5; letter-spacing: -0.01em; }
   .bul li { padding-left: .72em; text-indent: -.72em; }
   .summary { margin-top: 4pt; padding: 0 var(--side); }
 
-  .job { padding: 3.5pt var(--side) 4.5pt; }
+  .job { padding: 3pt var(--side) 4pt; }
   .jobs .job:nth-child(odd) { background: var(--band); }
   .jobs { margin-top: 4pt; }
   .job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; margin-bottom: 1.5pt; }
@@ -68,11 +68,12 @@
     display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column;
     gap: 0 0.4in; margin-top: 4pt; padding: 0 var(--side);
   }
-  .certs li { display: flex; align-items: baseline; font-size: 10.5pt; line-height: 1.55; letter-spacing: -0.02em; }
+  .certs li { display: flex; align-items: baseline; font-size: 10.5pt; line-height: 1.45; letter-spacing: -0.02em; }
   .lead { flex: 1; min-width: 14pt; margin: 0 3pt; border-bottom: 0.75pt solid var(--brown); transform: translateY(-2.5pt); }
 
   .skills { margin-top: 4pt; padding: 0 var(--side); }
-  .skills li { font-size: 9.6pt; line-height: 1.5; letter-spacing: -0.015em; }
+  .skills li { font-size: 9.6pt; line-height: 1.45; letter-spacing: -0.015em; }
+  .skills .nw { white-space: nowrap; }
 
   /* Contact band */
   .foot {
@@ -204,7 +205,8 @@
     <h2>Skills</h2>
     <ul class="skills bul">
       <li>• <b>Design &amp; Editing Tools:</b> Adobe After Effects, Illustrator, InDesign, Photoshop, Canva, CapCut, Figma, ReadyMag</li>
-      <li>• <b>Technical Skills:</b> Microsoft Excel, Microsoft Office Suite, SQL</li>
+      <li>• <b>Social &amp; Technical:</b> Sprout Social, Instagram, Facebook, LinkedIn, Microsoft Excel, Microsoft Office Suite, SQL</li>
+      <li>• <b>Marketing Skills:</b> <span class="nw">Copywriting &amp; Captions</span>, <span class="nw">Brand Voice Across Clients</span>, <span class="nw">Social Media Analytics &amp; Reporting</span>, <span class="nw">Content Calendars &amp; Scheduling</span>, <span class="nw">Short-Form Video &amp; Reels</span>, <span class="nw">Campaign &amp; Media Planning</span>, <span class="nw">Brand Identity &amp; Rebranding</span>, <span class="nw">Email Newsletters</span>, <span class="nw">Market Research</span>, <span class="nw">Personas &amp; Competitor Analysis</span></li>
       <li>• <b>Soft Skills:</b> Content Creation, Event Coordination, Organization, Time Management, Adaptability</li>
     </ul>
   </main>
