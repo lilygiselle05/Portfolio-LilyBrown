@@ -545,18 +545,19 @@ EOF
 page_foot lightbox; } > "$OUT/passion-projects.html"
 
 # ======================= MERCY HOUSE CASE STUDY =======================
-{ page_head "Mercy House Case Study | Lily Brown" "How Lily Brown and Lauren Bailey rebranded Mercy House, a Harrisonburg family shelter and thrift nonprofit, and planned its donation drive campaign." work "page-case" mercy "course-projects.html" "Course Projects"
+{ page_head "Mercy House Case Study | Lily Brown" "How Lily Brown and Lauren Bailey gave Mercy House, a Harrisonburg family shelter and thrift nonprofit, a modern brand refresh and planned its donation drive campaign." work "page-case" mercy "course-projects.html" "Course Projects"
 cat <<'EOF'
 <article class="case">
   <header class="case-hero">
     <div class="wrap">
       <p class="case-kicker">Case Study · Course Project</p>
       <h1 class="case-title"><span class="script halo">Mercy</span> <span class="case-title-word">House</span></h1>
-      <p class="case-sub">Nonprofit rebrand and donation drive campaign</p>
+      <p class="case-sub">A modern brand refresh and donation drive campaign</p>
       <dl class="case-meta">
         <div><dt>Client</dt><dd>Mercy House, a family shelter and thrift nonprofit in Harrisonburg, VA</dd></div>
         <div><dt>Course</dt><dd>Digital Vector Design (MKTG 331), Spring 2026</dd></div>
         <div><dt>Team</dt><dd>Lily Brown and Lauren Bailey</dd></div>
+        <div><dt>My role</dt><dd>Shared every stage with Lauren: research, the logo and identity system, the brand guide, and the campaign and activation plan</dd></div>
         <div><dt>Tools</dt><dd>Adobe Illustrator, Photoshop and Canva, plus ChatGPT for early exploration</dd></div>
         <div><dt>Goal</dt><dd>25% more in-person clothing and furniture donations over an 8-week drive</dd></div>
       </dl>
@@ -571,7 +572,7 @@ cat <<'EOF'
     <p class="case-step">01</p>
     <div class="case-body">
       <h2 id="c1">The challenge</h2>
-      <p>Mercy House runs a family shelter, rapid rehousing and thrift stores, and its website reports real reach. Its brand didn't carry that weight. It had a website and a Facebook page, an inactive Instagram, one font for everything, and thrift stores that looked like a separate organization from the shelter they fund.</p>
+      <p>Mercy House runs a family shelter, rapid rehousing and thrift stores, and its website reports real reach. Its brand didn't carry that weight. It had a website and a Facebook page, an inactive Instagram, one font for everything, and thrift stores that looked like a separate organization from the shelter they fund. It needed a modern refresh that tied the whole organization together.</p>
       <ul class="stat-tiles">
         <li><b>309</b><span>individuals served</span></li>
         <li><b>145</b><span>households served</span></li>
@@ -694,6 +695,18 @@ cat <<'EOF'
         <li><b>125</b><span>new email subscribers</span></li>
         <li><b>3</b><span>local partnerships</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="case-section wrap" aria-labelledby="c7">
+    <p class="case-step">07</p>
+    <div class="case-body">
+      <h2 id="c7">What I learned</h2>
+      <ol class="case-list">
+        <li><b>Consistency is what makes a brand recognizable.</b> Mercy House's problem wasn't a lack of good work. Its platforms just didn't look or sound related. One system for logo, color and type did more than any single new design.</li>
+        <li><b>Critique makes the work better.</b> Simplifying the logo, tightening spacing and raising contrast after feedback made it cleaner, more scalable and closer to the brand's message.</li>
+        <li><b>AI is a starting point, not the strategy.</b> ChatGPT's logo concepts looked polished but generic. The choices that worked came from understanding the audience and the mission.</li>
+      </ol>
     </div>
   </section>
 </article>
