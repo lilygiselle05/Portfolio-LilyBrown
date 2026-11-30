@@ -401,16 +401,20 @@ cat <<'EOF'
     <h1 class="role-title halo" id="role-title">KME.Digital</h1>
     <p class="role-sub">Social Media Intern</p>
   </header>
-  <section class="featured-results wrap" id="results" aria-labelledby="results-title">
+  <div class="role-top wrap">
+    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>restaurants and hospitality brands, health and wellness practices, home services and B2B organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
+    <section class="featured-results" id="results" aria-labelledby="results-title">
     <h2 class="results-title" id="results-title">Featured Client Results</h2>
     <ul class="fr-grid">
-      <li><b>390%+</b><span>engagement growth</span></li>
-      <li><b>900%+</b><span>link click growth</span></li>
-      <li><b>230%+</b><span>audience growth</span></li>
-      <li><b>11%+</b><span>LinkedIn engagement rate</span></li>
+      <li><b>390%+</b><span>engagement growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
+      <li><b>900%+</b><span>link click growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
+      <li><b>230%+</b><span>audience growth</span><small>B2B data company, Jun–Oct 2026 vs. prior 4 months</small></li>
+      <li><b>11%+</b><span>LinkedIn engagement rate</span><small>B2B data company and mental health practice, 2026</small></li>
     </ul>
-    <p class="results-source">Top results across KME.Digital client accounts, June to October 2026.</p>
-  </section>
+    <p class="results-source">From Sprout Social performance reports for KME.Digital client accounts.</p>
+    </section>
+  </div>
+  <h2 class="samples-title wrap">Work Samples</h2>
   <div class="carousel" data-carousel data-start="0" aria-roledescription="carousel" aria-label="KME.Digital work samples">
 EOF
 bash "$(dirname "$0")/slides.sh" kme
@@ -419,10 +423,6 @@ cat <<'EOF'
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
   <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
-  <hr class="role-rule">
-  <div class="role-body wrap">
-    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>restaurants and hospitality brands, health and wellness practices, home services and B2B organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
-  </div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-student-life.html">JMU Student Life <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
@@ -436,6 +436,10 @@ cat <<'EOF'
     <h1 class="role-title halo" id="role-title">JMU Student Life</h1>
     <p class="role-sub">Student Leadership and Involvement Program Assistant</p>
   </header>
+  <div class="role-top role-top-single wrap">
+    <p class="role-summary">I oversee <b>front desk operations</b>, providing quality customer service to <b>2,000+ students and professional staff</b>. I design <b>marketing assets</b>, including <b>social media posts, flyers and digital signage</b>, that promote campus resources to <b>20,000+ students</b>, and I help run <b>JMU Student Organization Night</b> for <b>350+ organizations</b> and <b>6,000+ attendees</b>.</p>
+  </div>
+  <h2 class="samples-title wrap">Work Samples</h2>
   <div class="carousel" data-carousel data-start="0" aria-roledescription="carousel" aria-label="JMU Student Life work samples">
 EOF
 bash "$(dirname "$0")/slides.sh" sli
@@ -444,10 +448,6 @@ cat <<'EOF'
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
   <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
-  <hr class="role-rule">
-  <div class="role-body wrap">
-    <p class="role-summary">I oversee <b>front desk operations</b>, providing quality customer service to <b>2,000+ students and professional staff</b>. I design <b>marketing assets</b>, including <b>social media posts, flyers and digital signage</b>, that promote campus resources to <b>20,000+ students</b>, and I help run <b>JMU Student Organization Night</b> for <b>350+ organizations</b> and <b>6,000+ attendees</b>.</p>
-  </div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-akpsi.html">JMU AKPsi <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF

@@ -234,6 +234,20 @@
       "kicker": "JMU Clubhouse"
     },
     {
+      "slug": "sli-shirt-front",
+      "title": "Student Life Staff Shirt | Front",
+      "desc": "T-shirt mockup for a staff-wide shirt, worn as a uniform at school-wide events and used to promote them.",
+      "kicker": "JMU SLI",
+      "tools": "Adobe Photoshop, Canva"
+    },
+    {
+      "slug": "sli-shirt-back",
+      "title": "Student Life Staff Shirt | Back",
+      "desc": "The back of the staff shirt, with the team's values around Wilson Hall and the office's program areas below.",
+      "kicker": "JMU SLI",
+      "tools": "Adobe Photoshop, Canva"
+    },
+    {
       "slug": "sli-clean-sink",
       "title": "Keep the Clubhouse Clean | Sink Poster",
       "desc": "A firmer reminder in the cleanup series, with a drawer illustration showing where items belong.",
@@ -262,20 +276,6 @@
       "title": "Creating Community After College | Event Banner",
       "desc": "Digital signage promoting the event on TV displays around campus, with a QR code to register.",
       "kicker": "JMU Off Campus Life"
-    },
-    {
-      "slug": "sli-shirt-front",
-      "title": "Student Life Staff Shirt | Front",
-      "desc": "T-shirt mockup for a staff-wide shirt, worn as a uniform at school-wide events and used to promote them.",
-      "kicker": "JMU SLI",
-      "tools": "Adobe Photoshop, Canva"
-    },
-    {
-      "slug": "sli-shirt-back",
-      "title": "Student Life Staff Shirt | Back",
-      "desc": "The back of the staff shirt, with the team's values around Wilson Hall and the office's program areas below.",
-      "kicker": "JMU SLI",
-      "tools": "Adobe Photoshop, Canva"
     }
   ],
   "akpsi": [

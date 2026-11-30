@@ -526,7 +526,7 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
 .role-title {
   position: relative; z-index: 1;
   font-weight: 800; text-transform: uppercase; letter-spacing: -0.04em; line-height: .9;
-  font-size: clamp(44px, 7.8vw, 106px);
+  font-size: clamp(44px, 6.6vw, 92px);
   color: var(--cream);
 }
 .role-title.halo { --halo: var(--brown); --hw: .04em; }
@@ -892,6 +892,29 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
 .akpsi-results .big-stats { margin-top: 14px; max-width: 760px; margin-inline: auto; }
 .akpsi-results .big-stats li { justify-content: center; text-align: center; padding: 12px 14px 13px; }
 .featured-results { padding-bottom: clamp(10px, 1.4vw, 18px); }
+
+/* Role page opening: what I did beside the results, then a labeled gallery */
+.role-top {
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 60px); align-items: center;
+  padding-top: clamp(20px, 2.4vw, 32px);
+}
+.role-top .role-summary { max-width: none; margin: 0; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.55; }
+.role-top .featured-results { max-width: none; margin: 0; padding: 0; }
+.role-top .fr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.role-top-single { display: block; }
+.role-top-single .role-summary { max-width: 880px; margin-inline: auto; text-align: center; }
+.samples-title {
+  display: flex; align-items: center; gap: 14px;
+  margin-top: clamp(28px, 3.2vw, 44px);
+  font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--pink);
+}
+.samples-title::before, .samples-title::after { content: ""; flex: 1; height: 2px; background: var(--pink); opacity: .6; }
+.samples-title + .carousel { margin-top: clamp(14px, 1.8vw, 24px); }
+@media (max-width: 860px) {
+  .role-top { grid-template-columns: minmax(0, 1fr); }
+  .role-top .role-summary { text-align: center; }
+}
 .ntile-label { font-weight: 700; text-transform: uppercase; letter-spacing: -0.005em; font-size: clamp(15px, 1.4vw, 18px); line-height: 1.2; margin-top: 6px; }
 .ntile-src { font-size: 13px; letter-spacing: .02em; opacity: .75; }
 .ntile:hover, .ntile:focus-visible { background: var(--cream); color: var(--brown); border-color: var(--pink); }
@@ -1125,3 +1148,6 @@ html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
   @view-transition { navigation: none; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Where each KME result came from */
+.fr-grid small { display: block; margin-top: 2px; font-size: 12px; font-weight: 500; line-height: 1.3; opacity: .75; text-wrap: balance; }
