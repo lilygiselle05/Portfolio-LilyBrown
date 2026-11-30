@@ -1,18 +1,52 @@
 (() => {
   const html = document.documentElement;
 
-  /* ---------- Loading screen: stays at least ~1.2s, then fades once the page has loaded ---------- */
+  /* ---------- Loading screen: stays at least ~1.2s and lifts only once the page is fully ready:
+     the page has loaded, the fonts are in, and every picture on the opening screen (including the
+     carousel's visible slides and reel stills) has loaded and decoded. A 10s cap means a slow or
+     broken image can never leave the loading screen stuck. ---------- */
   if (html.classList.contains('intro')) {
     const shownAt = performance.now();
+    let done = false;
     const finish = () => {
+      if (done) return;
+      done = true;
       const wait = Math.max(0, 1200 - (performance.now() - shownAt));
       setTimeout(() => {
         html.classList.add('intro-done');
         setTimeout(() => html.classList.remove('intro', 'intro-done'), 600);
       }, wait);
     };
-    if (document.readyState === 'complete') finish();
-    else window.addEventListener('load', finish, { once: true });
+    const settled = (img) => new Promise((resolve) => {
+      const ok = () => (img.decode ? img.decode().catch(() => {}) : Promise.resolve()).then(resolve);
+      if (img.complete) { ok(); return; }
+      img.addEventListener('load', ok, { once: true });
+      img.addEventListener('error', resolve, { once: true });
+    });
+    const onScreen = (el) => {
+      const r = el.getBoundingClientRect();
+      return r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth && r.width > 0;
+    };
+    const openingPictures = () => {
+      const imgs = [...document.querySelectorAll('img[src]')]
+        .filter((img) => !img.closest('.intro-screen') && (img.loading !== 'lazy' || onScreen(img)));
+      // Reel stills: preload each visible video's poster so it is ready when the screen lifts
+      document.querySelectorAll('video[poster]').forEach((v) => {
+        if (!onScreen(v)) return;
+        const still = new Image();
+        still.src = v.poster;
+        imgs.push(still);
+      });
+      return imgs.map(settled);
+    };
+    const pageLoaded = new Promise((resolve) => {
+      if (document.readyState === 'complete') resolve();
+      else window.addEventListener('load', resolve, { once: true });
+    });
+    pageLoaded
+      .then(() => Promise.all([document.fonts ? document.fonts.ready : null, ...openingPictures()]))
+      .then(finish, finish);
+    setTimeout(finish, 10000);
   }
 
   /* ---------- Image placeholders: a soft shimmer holds each frame until its picture arrives ---------- */
