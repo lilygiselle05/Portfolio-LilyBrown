@@ -152,10 +152,10 @@ cat <<'EOF'
         <div class="intro-text">
           <h1 class="intro-name"><span class="sr-only">Lily Brown</span><span class="script halo" aria-hidden="true">Lily</span><span class="intro-last" aria-hidden="true">Brown</span></h1>
           <p class="intro-bio"><b>Senior at James Madison University</b> studying Marketing with a concentration in <b>Digital Marketing.</b> I blend <b>creativity and strategy</b> to build content that connects brands with their audiences.</p>
-          <a class="teaser" href="#numbers" aria-label="See my results: 176K+ Instagram views, 8,900+ client impressions, 10%+ LinkedIn engagement rate">
+          <a class="teaser" href="#numbers" aria-label="See my results: 390%+ engagement growth, 176K+ Instagram views, 900%+ link click growth">
+            <span class="teaser-stat"><b>390%+</b><span>engagement growth</span></span>
             <span class="teaser-stat"><b>176K+</b><span>Instagram views</span></span>
-            <span class="teaser-stat"><b>8,900+</b><span>client impressions</span></span>
-            <span class="teaser-stat"><b>10%+</b><span>LinkedIn engagement</span></span>
+            <span class="teaser-stat"><b>900%+</b><span>link click growth</span></span>
             <span class="teaser-more">See my results <svg aria-hidden="true"><use href="#i-down"/></svg></span>
           </a>
           <div class="btn-row">
@@ -175,9 +175,9 @@ cat <<'EOF'
   <div class="wrap">
     <h2 class="featured-title" id="numbers-title"><span class="script halo">By the</span> <span class="featured-word">Numbers</span></h2>
     <ul class="numbers-grid">
-      <li><a class="ntile" href="kme-digital.html#results"><b>8,900+</b><span class="ntile-label">impressions across client accounts</span><span class="ntile-src">KME.Digital</span></a></li>
-      <li><a class="ntile" href="kme-digital.html#results"><b>3,100+</b><span class="ntile-label">video views across client accounts</span><span class="ntile-src">KME.Digital</span></a></li>
-      <li><a class="ntile" href="kme-digital.html#results"><b>10%+</b><span class="ntile-label">LinkedIn engagement rate across client accounts</span><span class="ntile-src">KME.Digital</span></a></li>
+      <li><a class="ntile" href="kme-digital.html#results"><b>390%+</b><span class="ntile-label">engagement growth</span><span class="ntile-src">KME.Digital</span></a></li>
+      <li><a class="ntile" href="kme-digital.html#results"><b>900%+</b><span class="ntile-label">link click growth</span><span class="ntile-src">KME.Digital</span></a></li>
+      <li><a class="ntile" href="kme-digital.html#results"><b>230%+</b><span class="ntile-label">audience growth</span><span class="ntile-src">KME.Digital</span></a></li>
       <li><a class="ntile" href="jmu-akpsi.html"><b>176K+</b><span class="ntile-label">Instagram views in 90 days</span><span class="ntile-src">JMU Alpha Kappa Psi</span></a></li>
       <li><a class="ntile" href="jmu-akpsi.html"><b>325%+</b><span class="ntile-label">Instagram view growth</span><span class="ntile-src">JMU Alpha Kappa Psi</span></a></li>
       <li><a class="ntile" href="jmu-akpsi.html"><b>260%+</b><span class="ntile-label">Instagram viewer growth</span><span class="ntile-src">JMU Alpha Kappa Psi</span></a></li>
@@ -404,12 +404,12 @@ cat <<'EOF'
   <section class="featured-results wrap" id="results" aria-labelledby="results-title">
     <h2 class="results-title" id="results-title">Featured Client Results</h2>
     <ul class="fr-grid">
-      <li><b>8,900+</b><span>impressions</span></li>
-      <li><b>3,100+</b><span>video views</span></li>
-      <li><b>570+</b><span>engagements</span></li>
-      <li><b>10%+</b><span>LinkedIn engagement rate</span></li>
+      <li><b>390%+</b><span>engagement growth</span></li>
+      <li><b>900%+</b><span>link click growth</span></li>
+      <li><b>230%+</b><span>audience growth</span></li>
+      <li><b>11%+</b><span>LinkedIn engagement rate</span></li>
     </ul>
-    <p class="results-source">Combined across three client accounts, June to October 2026.</p>
+    <p class="results-source">Top results across KME.Digital client accounts, June to October 2026.</p>
   </section>
   <div class="carousel" data-carousel data-start="0" aria-roledescription="carousel" aria-label="KME.Digital work samples">
 EOF
