@@ -501,7 +501,7 @@ cat <<'EOF'
 
   <hr class="role-rule">
   <div class="role-body wrap">
-    <p class="role-summary">On the chapter's <b>Marketing and Event Planning Committees</b>, I support the creation of <b>social media assets</b>, like the <b>Yellow Rose Formal recap</b>, that helped grow the chapter Instagram to <b>176K+ views (+325%)</b> and <b>21K+ viewers (+260%)</b>. I also help organize <b>business panels and fundraising events</b> that support the chapter's initiatives.</p>
+    <p class="role-summary">On the chapter's <b>Marketing and Event Planning Committees</b>, I support the creation of <b>social media assets</b>, like the <b>Yellow Rose Formal recap</b>, that helped grow the chapter Instagram to <b>176K+ views (+325%)</b> and <b>21K+ viewers (+260%)</b>. On the Event Planning Committee, I plan the chapter's <b>winter and spring away formals</b> for <b>120+ attendees</b>, and I help organize <b>business panels and fundraising events</b> that support the chapter's initiatives.</p>
   </div>
   <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="course-projects.html">Course projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
