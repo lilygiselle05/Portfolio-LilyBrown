@@ -195,7 +195,7 @@ cat <<'EOF'
     <h2 class="sr-only" id="explore-title">Explore the portfolio</h2>
     <div class="explore-grid">
       <article class="ecard">
-        <div class="ecard-img"><img src="images/card-about.jpg" alt="Lily at a campus networking event" style="object-position:50% 50%" loading="lazy"></div>
+        <div class="ecard-img"><img src="images/about-waterfall.jpg" alt="Lily posing in front of a waterfall on a hike" style="object-position:50% 45%" loading="lazy"></div>
         <div class="ecard-body">
           <h3>About<br>Me</h3>
           <p>Get to know me, my skills and my certifications.</p>
@@ -242,7 +242,7 @@ cat <<'EOF'
       <div class="about-left">
         <h1 class="about-title" id="about-title"><span class="script halo">About</span> <span class="about-me">Me</span></h1>
         <div class="about-photo">
-          <figure class="photo-frame"><img src="images/about-waterfall.jpg" alt="Lily posing in front of a waterfall on a hike" width="1200" height="1087" style="object-position: 76% 50%"></figure>
+          <figure class="photo-frame"><img src="images/headshot.jpg" alt="Portrait of Lily Brown" width="900" height="1200"></figure>
           <div class="sticker" aria-hidden="true">
             <p class="sticker-hello">Hello</p>
             <p class="sticker-my">My name is</p>
