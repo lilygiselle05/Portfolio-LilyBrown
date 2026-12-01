@@ -1191,3 +1191,11 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .car-goal b { font-weight: 800; color: var(--pink); text-transform: uppercase; font-size: .85em; letter-spacing: .06em; }
 .lb-goal { font-size: clamp(14px, 1.2vw, 16px); line-height: 1.4; }
 .lb-goal b { font-weight: 800; color: var(--pink); text-transform: uppercase; font-size: .85em; letter-spacing: .06em; }
+
+/* Softer corners: buttons, tags and clickable stat chips get a gentle rounding */
+:root { --radius: 6px; }
+.btn, .next a, .nav-back, .car-btn, .tags li, .teaser-stat, .submenu-toggle, .lb-close, .lb-nav { border-radius: var(--radius); }
+.ccard { border-radius: var(--radius); overflow: hidden; }
+.btn-framed { border-radius: calc(var(--radius) + 2px); }
+/* "May 2027 Grad" tag on Home sits in brown so the row reads calmer */
+.tags li:last-child { background: var(--brown); color: var(--cream); }
