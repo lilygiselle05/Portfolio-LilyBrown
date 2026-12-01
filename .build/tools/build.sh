@@ -195,7 +195,7 @@ cat <<'EOF'
     <h2 class="sr-only" id="explore-title">Explore the portfolio</h2>
     <div class="explore-grid">
       <article class="ecard">
-        <div class="ecard-img"><img src="images/about-card.jpg" alt="Lily posing in front of a waterfall on a hike" style="object-position:50% 50%" loading="lazy"></div>
+        <div class="ecard-img"><img class="ecard-dim" src="images/about-card.jpg" alt="Lily posing in front of a waterfall on a hike" style="object-position:50% 50%" loading="lazy"></div>
         <div class="ecard-body">
           <h3>About<br>Me</h3>
           <p>Get to know me, my skills and my certifications.</p>

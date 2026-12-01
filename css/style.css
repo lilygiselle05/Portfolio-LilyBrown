@@ -383,6 +383,8 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .ecard { position: relative; display: flex; flex-direction: column; background: var(--cream); margin-bottom: 24px; }
 .ecard-img { border: 5px solid var(--brown); border-bottom: 0; aspect-ratio: 300 / 220; overflow: hidden; }
 .ecard-img img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.94); transition: transform .5s ease, filter .35s ease; }
+/* The waterfall cover is brighter than the others, so it rests a bit darker until hovered */
+.ecard-img img.ecard-dim { filter: brightness(.78); }
 .ecard { cursor: pointer; }
 .ecard:hover .ecard-img img, .ecard:focus-within .ecard-img img { transform: scale(1.04); filter: brightness(1.2); }
 .ecard-body { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 14px clamp(14px, 1.6vw, 20px) 50px; }
