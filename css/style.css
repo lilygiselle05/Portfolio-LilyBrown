@@ -1219,3 +1219,26 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .next-back { align-items: flex-start; }
 .next-back a svg { transition: transform .2s; }
 .next-back a:hover svg { transform: translateX(-3px); }
+
+/* Phones and small tablets: headshot sits beside the name (with the About me link under it),
+   so the whole intro, including the way to the About page, fits on the first screen */
+@media (max-width: 860px) {
+  .intro-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "name side" "bio bio" "teaser teaser" "btns btns";
+    column-gap: 14px; row-gap: 0; align-items: center;
+  }
+  .intro-text { display: contents; }
+  .intro-name { grid-area: name; }
+  .intro-bio { grid-area: bio; }
+  .home-intro .teaser { grid-area: teaser; }
+  .home-intro .btn-row { grid-area: btns; }
+  .intro-side { grid-area: side; justify-self: end; align-self: center; width: clamp(104px, 30vw, 190px); max-width: none; gap: 6px; }
+  .intro-side .intro-photo { width: 100%; max-width: none; }
+  .intro-about { font-size: 12px; gap: 4px; }
+  .intro-about svg { width: 13px; height: 13px; }
+}
+@media (max-width: 480px) {
+  .intro-name .script { font-size: clamp(60px, 20vw, 88px); }
+  .intro-last { font-size: clamp(42px, 13.5vw, 60px); }
+}
