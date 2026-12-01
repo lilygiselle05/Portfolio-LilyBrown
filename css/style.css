@@ -72,13 +72,13 @@ html.intro .intro-screen {
   /* Safety net: fades out on its own even if the page never reports "loaded" */
   animation: intro-out .5s ease 10.5s forwards;
 }
-html.intro.intro-done .intro-screen { animation: intro-out .5s ease forwards; }
+html.intro.intro-done .intro-screen { animation: intro-out .75s cubic-bezier(.4, 0, .2, 1) forwards; }
 /* Fresh loads after the first page of a visit (a refresh or a page opened directly): the same cover
    hides the page until it is fully laid out, but with no minimum time; the logo only fades in if the
    wait is long enough to notice. Clicking between pages keeps the cross-fade instead. */
 html.intro-quick .intro-screen { animation-delay: 4.5s; }
 html.intro-quick .loader-inner { opacity: 0; animation: quick-logo .3s ease .45s forwards; }
-html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease forwards; }
+html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .5s cubic-bezier(.4, 0, .2, 1) forwards; }
 @keyframes quick-logo { to { opacity: 1; } }
 .loader-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .loader-logo {
@@ -1242,3 +1242,6 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   .intro-name .script { font-size: clamp(60px, 20vw, 88px); }
   .intro-last { font-size: clamp(42px, 13.5vw, 60px); }
 }
+
+/* Keep the page width constant whether or not a scrollbar is showing (no sideways jump on load) */
+html { scrollbar-gutter: stable; }

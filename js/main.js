@@ -21,7 +21,7 @@
           if (lifted) return;
           lifted = true;
           html.classList.add('intro-done');
-          setTimeout(() => html.classList.remove('intro', 'intro-done', 'intro-quick'), quick ? 320 : 600);
+          setTimeout(() => html.classList.remove('intro', 'intro-done', 'intro-quick'), quick ? 560 : 800);
         };
         requestAnimationFrame(() => requestAnimationFrame(lift));
         setTimeout(lift, 150);
@@ -53,8 +53,25 @@
       if (document.readyState === 'complete') resolve();
       else window.addEventListener('load', resolve, { once: true });
     });
+    // Last step: wait until nothing on the page has moved or changed size for a moment, so the
+    // cover never lifts in the middle of a reflow (fonts swapping in, a carousel measuring itself).
+    const layoutSettled = () => new Promise((resolve) => {
+      const QUIET = 250; // ms with no movement
+      let timer = setTimeout(done, QUIET);
+      let ro = null; let po = null;
+      function done() { if (ro) ro.disconnect(); if (po) po.disconnect(); resolve(); }
+      const bump = () => { clearTimeout(timer); timer = setTimeout(done, QUIET); };
+      try { po = new PerformanceObserver(bump); po.observe({ type: 'layout-shift' }); } catch (e) {}
+      if ('ResizeObserver' in window) {
+        ro = new ResizeObserver(bump);
+        ro.observe(document.body);
+        document.querySelectorAll('main > section, .nav, .intro-card, .carousel').forEach((el) => ro.observe(el));
+      }
+      setTimeout(done, 1500); // never wait longer than this for things to settle
+    });
     pageLoaded
       .then(() => Promise.all([document.fonts ? document.fonts.ready : null, ...openingPictures()]))
+      .then(layoutSettled, layoutSettled)
       .then(finish, finish);
     setTimeout(finish, quick ? 4000 : 10000);
   }
