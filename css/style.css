@@ -1198,3 +1198,16 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .btn-framed { border-radius: calc(var(--radius) + 2px); }
 /* "May 2027 Grad" tag on Home sits in brown so the row reads calmer */
 .tags li:last-child { background: var(--brown); color: var(--cream); }
+
+/* Home: headshot with an "About me" link underneath */
+.intro-side { align-self: center; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.intro-side .intro-photo { width: 100%; margin-top: 0; }
+.intro-about { color: var(--brown); }
+.intro-about:hover svg { transform: translateX(3px); }
+@media (min-width: 861px) {
+  .intro-side { justify-self: end; width: 100%; }
+  .intro-side .intro-photo { max-height: calc(100svh - var(--nav-h) - 12vh - 44px); }
+}
+@media (max-width: 860px) {
+  .intro-side { justify-self: center; width: 100%; max-width: 360px; }
+}

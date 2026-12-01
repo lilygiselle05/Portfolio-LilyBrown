@@ -164,9 +164,12 @@ cat <<'EOF'
             <a class="btn btn-outline" href="contact.html">Contact me <svg aria-hidden="true"><use href="#i-next"/></svg></a>
           </div>
         </div>
-        <figure class="photo-frame intro-photo">
-          <img src="images/headshot.jpg" alt="Portrait of Lily Brown" width="900" height="1200">
-        </figure>
+        <div class="intro-side">
+          <figure class="photo-frame intro-photo">
+            <img src="images/headshot.jpg" alt="Portrait of Lily Brown" width="900" height="1200">
+          </figure>
+          <a class="teaser-more intro-about" href="about.html">About me <svg aria-hidden="true"><use href="#i-next"/></svg></a>
+        </div>
       </div>
     </div>
 </section>
@@ -239,7 +242,7 @@ cat <<'EOF'
       <div class="about-left">
         <h1 class="about-title" id="about-title"><span class="script halo">About</span> <span class="about-me">Me</span></h1>
         <div class="about-photo">
-          <figure class="photo-frame"><img src="images/headshot.jpg" alt="Portrait of Lily Brown" width="900" height="1200"></figure>
+          <figure class="photo-frame"><img src="images/about-waterfall.jpg" alt="Lily posing in front of a waterfall on a hike" width="1200" height="1087" style="object-position: 76% 50%"></figure>
           <div class="sticker" aria-hidden="true">
             <p class="sticker-hello">Hello</p>
             <p class="sticker-my">My name is</p>
