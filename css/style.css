@@ -1211,3 +1211,9 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 @media (max-width: 860px) {
   .intro-side { justify-self: center; width: 100%; max-width: 360px; }
 }
+
+/* Marketing Experience pages: Back (left) and Next (right) at the bottom */
+.page-nav { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.next-back { align-items: flex-start; }
+.next-back a svg { transition: transform .2s; }
+.next-back a:hover svg { transform: translateX(-3px); }

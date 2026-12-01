@@ -427,7 +427,7 @@ cat <<'EOF'
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
   <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
-  <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-student-life.html">JMU Student Life <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
+  <div class="wrap page-nav"><div class="next next-pink next-back"><span>Back:</span><a href="experience.html"><svg aria-hidden="true"><use href="#i-prev"/></svg> Marketing experience</a></div><div class="next next-pink"><span>Next:</span><a href="jmu-student-life.html">JMU Student Life <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
 page_foot lightbox; } > "$OUT/kme-digital.html"
@@ -452,7 +452,7 @@ cat <<'EOF'
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
   <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
-  <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="jmu-akpsi.html">JMU AKPsi <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
+  <div class="wrap page-nav"><div class="next next-pink next-back"><span>Back:</span><a href="experience.html"><svg aria-hidden="true"><use href="#i-prev"/></svg> Marketing experience</a></div><div class="next next-pink"><span>Next:</span><a href="jmu-akpsi.html">JMU AKPsi <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
 page_foot lightbox; } > "$OUT/jmu-student-life.html"
@@ -506,7 +506,7 @@ cat <<'EOF'
   <div class="role-body wrap">
     <p class="role-summary">On the chapter's <b>Marketing and Event Planning Committees</b>, I support the creation of <b>social media assets</b>, like the <b>Yellow Rose Formal recap</b>, that helped grow the chapter Instagram to <b>176K+ views (+325%)</b> and <b>21K+ viewers (+260%)</b>. On the Event Planning Committee, I plan the chapter's <b>winter and spring away formals</b> for <b>120+ attendees</b>, and I help organize <b>business panels and fundraising events</b> that support the chapter's initiatives.</p>
   </div>
-  <div class="wrap"><div class="next next-pink"><span>Next:</span><a href="course-projects.html">Course projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
+  <div class="wrap page-nav"><div class="next next-pink next-back"><span>Back:</span><a href="experience.html"><svg aria-hidden="true"><use href="#i-prev"/></svg> Marketing experience</a></div><div class="next next-pink"><span>Next:</span><a href="course-projects.html">Course projects <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
 page_foot; } > "$OUT/jmu-akpsi.html"
