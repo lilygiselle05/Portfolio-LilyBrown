@@ -4,13 +4,13 @@
    over from the design. It commits to one look (cream, espresso, blush pink), so there is
    no dark theme. */
 :root {
-  --brown: #381305;
-  --brown-soft: #381305;
+  --brown: #5A3524;
+  --brown-soft: #5A3524;
   --cream: #faf4e6;
   --tan: #beb5a2;
   --pink: #f599b7;
   --white: #fffef8;
-  --ink: #381305;
+  --ink: #5A3524;
   --postcard: #faf4e6;
   --letterbox: #faf4e6;
 
@@ -273,7 +273,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   min-width: 270px; margin: 0; padding: 8px 0; list-style: none;
   background: var(--cream);
   border: 2px solid var(--brown);
-  box-shadow: 0 14px 28px rgb(56 19 5 / .2);
+  box-shadow: 0 14px 28px rgb(90 53 36 / .2);
 }
 .nav-item:hover .submenu, .nav-item.is-open .submenu { display: block; }
 .submenu a {
@@ -421,7 +421,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   padding: 3.4cqw 3.4cqw 3.6cqw;
   text-align: center;
   transform: rotate(-4deg);
-  box-shadow: 0 6px 16px rgb(56 19 5 / .25);
+  box-shadow: 0 6px 16px rgb(90 53 36 / .25);
 }
 .sticker p { margin: 0; }
 .sticker-hello { font: 700 12cqw/0.95 var(--label); text-transform: uppercase; letter-spacing: .02em; }
@@ -433,7 +433,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   padding: 3cqw 2cqw 4cqw;
   letter-spacing: 0;
 }
-.star { position: absolute; color: var(--white); filter: drop-shadow(0 1px 2px rgb(56 19 5 / .2)); }
+.star { position: absolute; color: var(--white); filter: drop-shadow(0 1px 2px rgb(90 53 36 / .2)); }
 .star-1 { width: 30cqw; height: 30cqw; right: 3%; bottom: 3%; transform: rotate(-10deg); }
 .star-2 { width: 14cqw; height: 14cqw; right: -6%; bottom: 17%; transform: rotate(12deg); }
 .star-3 { width: 18cqw; height: 18cqw; right: 1%; bottom: -10%; transform: rotate(-4deg); }
@@ -466,7 +466,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .icon {
   width: min(100%, 121px); aspect-ratio: 1;
   border-radius: 22.5%; overflow: hidden;
-  box-shadow: 0 2px 6px rgb(56 19 5 / .12);
+  box-shadow: 0 2px 6px rgb(90 53 36 / .12);
   transition: transform .2s;
 }
 .software li:hover .icon { transform: translateY(-3px); }
@@ -741,7 +741,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   aspect-ratio: 1934 / 1258;
   background: var(--postcard) url("../images/postcard.jpg") center / 100% 100% no-repeat;
   border-radius: 6px;
-  box-shadow: 0 10px 30px rgb(56 19 5 / .22);
+  box-shadow: 0 10px 30px rgb(90 53 36 / .22);
   container-type: inline-size;
   color: var(--ink);
 }
@@ -836,7 +836,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
   display: none;
 }
 .lightbox[open] { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
-.lightbox::backdrop { background: rgb(56 19 5 / .92); }
+.lightbox::backdrop { background: rgb(90 53 36 / .92); }
 .lb-figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 56px 8px 24px; max-height: 100%; }
 .lb-figure img, .lb-figure video {
   max-width: 100%; max-height: calc(100vh - 210px); max-height: calc(100dvh - 210px);
@@ -1091,7 +1091,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
     flex-direction: column;
     background: var(--tan);
     padding: 6px var(--gutter-r) 14px var(--gutter-l);
-    box-shadow: 0 10px 20px rgb(56 19 5 / .18);
+    box-shadow: 0 10px 20px rgb(90 53 36 / .18);
     max-height: calc(100dvh - var(--nav-h) - env(safe-area-inset-top, 0px));
     overflow-y: auto;
   }
