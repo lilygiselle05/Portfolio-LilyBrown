@@ -1193,7 +1193,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .28s ease
 .lb-goal b { font-weight: 800; color: var(--pink); text-transform: uppercase; font-size: .85em; letter-spacing: .06em; }
 
 /* Softer corners: buttons, tags and clickable stat chips get a gentle rounding */
-:root { --radius: 6px; }
+:root { --radius: 10px; }
 .btn, .next a, .nav-back, .car-btn, .tags li, .teaser-stat, .submenu-toggle, .lb-close, .lb-nav { border-radius: var(--radius); }
 .ccard { border-radius: var(--radius); overflow: hidden; }
 .btn-framed { border-radius: calc(var(--radius) + 2px); }
