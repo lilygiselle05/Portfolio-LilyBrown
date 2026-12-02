@@ -409,9 +409,7 @@ cat <<'EOF'
     <h1 class="role-title halo" id="role-title">KME.Digital</h1>
     <p class="role-sub">Social Media Intern</p>
   </header>
-  <div class="role-top wrap">
-    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>home services companies, health and wellness practices, a fashion resale app, B2B tech and community organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
-    <section class="featured-results" id="results" aria-labelledby="results-title">
+  <section class="featured-results wrap" id="results" aria-labelledby="results-title">
     <h2 class="results-title" id="results-title">Featured Client Results</h2>
     <ul class="fr-grid">
       <li><b>390%+</b><span>engagement growth</span><small>Mental health practice, Oct vs. Sep 2026</small></li>
@@ -420,8 +418,7 @@ cat <<'EOF'
       <li><b>11%+</b><span>LinkedIn engagement rate</span><small>B2B data company and mental health practice, 2026</small></li>
     </ul>
     <p class="results-source">From Sprout Social performance reports for KME.Digital client accounts.</p>
-    </section>
-  </div>
+  </section>
   <h2 class="samples-title wrap">Work Samples</h2>
   <div class="carousel" data-carousel data-filter="industry" data-start="0" aria-roledescription="carousel" aria-label="KME.Digital work samples">
 EOF
@@ -431,6 +428,10 @@ cat <<'EOF'
     <button class="car-btn car-next" type="button" aria-label="Next sample"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
   </div>
   <div class="car-caption" aria-live="polite"><p class="car-kicker"></p><p class="car-title"></p><p class="car-desc"></p><p class="car-goal" hidden></p><p class="car-tools"></p><p class="car-link" hidden><a href="#" target="_blank" rel="noopener"></a></p></div>
+  <hr class="role-rule">
+  <div class="role-body wrap">
+    <p class="role-summary">I create social media content for <b>7–10 agency clients</b>, including <b>home services companies, health and wellness practices, a fashion resale app, B2B tech and community organizations</b>. I design graphics and edit <b>short-form video</b> using <b>Canva, CapCut and Adobe After Effects</b>, matching each client's <b>brand voice and guidelines</b>, and I <b>schedule and publish posts</b> across social media platforms while <b>monitoring engagement</b>.</p>
+  </div>
   <div class="wrap page-nav"><div class="next next-pink next-back"><span>Back:</span><a href="experience.html"><svg aria-hidden="true"><use href="#i-prev"/></svg> Marketing experience</a></div><div class="next next-pink"><span>Next:</span><a href="jmu-student-life.html">JMU Student Life <svg aria-hidden="true"><use href="#i-next"/></svg></a></div></div>
 </section>
 EOF
