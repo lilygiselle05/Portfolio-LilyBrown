@@ -490,22 +490,48 @@
     if (filterKey) {
       const names = [...new Set(all.map((s) => s.dataset[filterKey]).filter(Boolean))];
       if (names.length > 1) {
+        // Shown as a row of "folders": each has two pieces peeking out of the top, its name and
+        // how many pieces are inside. The first folder holds the full gallery.
         const bar = document.createElement('div');
-        bar.className = 'car-filter';
+        bar.className = 'car-folders';
         bar.setAttribute('role', 'group');
-        bar.setAttribute('aria-label', `Filter work samples by ${filterKey}`);
+        bar.setAttribute('aria-label', `Browse work samples by ${filterKey}`);
         filterBtns = ['', ...names].map((value) => {
+          const group = value ? all.filter((s) => s.dataset[filterKey] === value) : all;
+          // two cover pieces: the first one, plus one from a different client (or group) when there is one
+          const first = group[0];
+          const second = group.find((s) => (value ? s.dataset.kicker !== first.dataset.kicker : s.dataset[filterKey] !== first.dataset[filterKey]))
+            || group[1];
           const b = document.createElement('button');
           b.type = 'button';
-          b.className = 'car-filter-btn';
+          b.className = 'folder';
           b.dataset.value = value;
-          b.textContent = value || 'All';
+          const photos = document.createElement('span');
+          photos.className = 'folder-photos';
+          photos.setAttribute('aria-hidden', 'true');
+          [first, second].filter(Boolean).forEach((s) => {
+            const img = document.createElement('img');
+            img.alt = '';
+            img.loading = 'lazy';
+            img.src = s.dataset.thumb || mediaSrc(s);
+            photos.appendChild(img);
+          });
+          const body = document.createElement('span');
+          body.className = 'folder-body';
+          const name = document.createElement('span');
+          name.className = 'folder-name';
+          name.textContent = value || 'Full Gallery';
           const num = document.createElement('span');
-          num.textContent = String(value ? all.filter((s) => s.dataset[filterKey] === value).length : all.length);
-          b.append(' ', num);
+          num.className = 'folder-count';
+          num.textContent = `${group.length} ${group.length === 1 ? 'piece' : 'pieces'}`;
+          body.append(name, num);
+          b.append(photos, body);
           b.setAttribute('aria-pressed', value ? 'false' : 'true');
           if (!value) b.classList.add('is-active');
-          b.addEventListener('click', () => applyFilter(value));
+          b.addEventListener('click', () => {
+            applyFilter(value);
+            root.scrollIntoView({ block: 'nearest', behavior: reduceMotion ? 'auto' : 'smooth' });
+          });
           bar.appendChild(b);
           return b;
         });
