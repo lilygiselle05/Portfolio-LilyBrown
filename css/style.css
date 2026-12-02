@@ -1379,3 +1379,7 @@ html { scrollbar-gutter: stable; }
 .samples-title { margin-top: clamp(14px, 1.7vw, 22px); }
 .car-folders { margin-top: clamp(12px, 1.4vw, 18px); }
 .car-folders + .carousel { margin-top: clamp(12px, 1.6vw, 22px); }
+
+/* Folder titles in white on the pink folders; the open (cream) folder keeps brown text */
+.folder:not(.is-active) { color: var(--white); }
+.folder:not(.is-active) .folder-count { opacity: .9; }
