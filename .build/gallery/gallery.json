@@ -12,21 +12,43 @@
     },
     {
       "slug": "bfc-worth-the-money",
-      "title": "Educational Carousel Cover",
-      "desc": "Cover slide for a carousel on five fence upgrades worth the investment, set in a muted olive palette that reads calm and premium.",
+      "title": "Educational Carousel: 5 Things Worth the Money",
+      "desc": "Carousel on five fence upgrades worth the investment. A muted olive cover leads into numbered tip cards, where the project photo does the selling.",
       "kicker": "Builders Fence Company",
       "tools": "Canva",
       "goal": "Position the company as a trusted expert and get the carousel saved",
-      "industry": "Home Services"
+      "industry": "Home Services",
+      "stack": [
+        "bfc-wide-gate"
+      ]
     },
     {
-      "slug": "bfc-wide-gate",
-      "title": "Educational Carousel Slide 1",
-      "desc": "The first tip in the carousel. A numbered card keeps every slide consistent while the project photo does the selling.",
+      "slug": "bfc-holiday-guests",
+      "title": "Holiday Guest Checklist Carousel",
+      "desc": "Five-slide carousel that walks homeowners through the entrance, deck and fence line with handwritten checklists, ending on a nudge to plan next year's fence.",
       "kicker": "Builders Fence Company",
-      "tools": "Canva",
-      "goal": "Turn a practical tip into a reason to consider an upgrade",
-      "industry": "Home Services"
+      "goal": "Stay useful during the holidays and prompt off-season fence planning",
+      "industry": "Home Services",
+      "stack": [
+        "bfc-holiday-guests-2",
+        "bfc-holiday-guests-3",
+        "bfc-holiday-guests-4",
+        "bfc-holiday-guests-5"
+      ]
+    },
+    {
+      "slug": "bfc-project-review",
+      "title": "Project and Review Carousel",
+      "desc": "Four slides tour a finished fence project from different angles, then the last slide reveals the customer's review.",
+      "kicker": "Builders Fence Company",
+      "goal": "Pair proof of the work with the customer's own words",
+      "industry": "Home Services",
+      "stack": [
+        "bfc-project-review-2",
+        "bfc-project-review-3",
+        "bfc-project-review-4",
+        "bfc-project-review-5"
+      ]
     },
     {
       "slug": "bfc-word-search",
@@ -57,21 +79,89 @@
     },
     {
       "slug": "nova-before",
-      "title": "Before and After, Part 1",
-      "desc": "Opening slide of a carousel showcasing a window project. The large label and arrow prompt followers to swipe for the finished result.",
+      "title": "Before and After Carousel",
+      "desc": "Two-slide showcase of a window project. A large label and arrow prompt the swipe, and the after shot uses the same angle so the change is easy to compare.",
       "kicker": "NOVA Exteriors",
       "tools": "Canva",
-      "goal": "Hook viewers to swipe and see the transformation",
+      "goal": "Hook viewers to swipe and prove the quality of the work",
+      "industry": "Home Services",
+      "stack": [
+        "nova-after"
+      ]
+    },
+    {
+      "slug": "nova-hoa-faq",
+      "title": "HOA FAQ Carousel",
+      "desc": "Two-slide FAQ answering how the company works with HOAs, backed by about 30 years and more than ten thousand installations.",
+      "kicker": "NOVA Exteriors",
+      "goal": "Remove a common worry for homeowners in HOA communities",
+      "industry": "Home Services",
+      "stack": [
+        "nova-hoa-faq-2"
+      ]
+    },
+    {
+      "slug": "nova-review",
+      "title": "Customer Review Graphic",
+      "desc": "A five-star Google review set over a photo of the customer's newly installed doors.",
+      "kicker": "NOVA Exteriors",
+      "goal": "Build trust with social proof from a real customer",
       "industry": "Home Services"
     },
     {
-      "slug": "nova-after",
-      "title": "Before and After, Part 2",
-      "desc": "The second half of the window project showcase, shot from the same angle so the finished exterior is easy to compare.",
+      "slug": "nova-5-things",
+      "title": "\"5 Things Worth the Money\" Reel",
+      "desc": "Reel listing five home upgrades worth paying for, with each line appearing over a slow push-in on a brick home's entry.",
       "kicker": "NOVA Exteriors",
-      "tools": "Canva",
-      "goal": "Prove the quality of the work with a clear side-by-side result",
+      "goal": "Position the company as the expert on exterior upgrades",
+      "industry": "Home Services",
+      "video": true
+    },
+    {
+      "slug": "nova-door-questions",
+      "title": "Front Door Questions Reel",
+      "desc": "Reel posing three questions to ask before choosing a front door, revealed one at a time beside a bright orange door.",
+      "kicker": "NOVA Exteriors",
+      "goal": "Help homeowners think through a door purchase",
+      "industry": "Home Services",
+      "video": true
+    },
+    {
+      "slug": "nova-home-upgrades",
+      "title": "\"One Upgrade\" Engagement Reel",
+      "desc": "Reel asking which part of the home viewers would upgrade first, cutting between roof, windows and front door before a prompt to comment.",
+      "kicker": "NOVA Exteriors",
+      "goal": "Spark comments and learn which services followers want",
+      "industry": "Home Services",
+      "video": true
+    },
+    {
+      "slug": "nova-reminder",
+      "title": "Project Reminder Reel",
+      "desc": "Reel styled as a phone reminder and notification, nudging homeowners to finally schedule the project still on their list.",
+      "kicker": "NOVA Exteriors",
+      "goal": "Turn a someday project into a booked consultation",
+      "industry": "Home Services",
+      "video": true
+    },
+    {
+      "slug": "fci-best-of-loudoun",
+      "title": "Best of Loudoun Winner Announcement",
+      "desc": "Announcement graphic celebrating the company's 2026 Best of Loudoun win, with the award badge over its mobile showroom van.",
+      "kicker": "Floor Coverings International",
+      "goal": "Build credibility by sharing a local award",
       "industry": "Home Services"
+    },
+    {
+      "slug": "fci-flooring-quiz",
+      "title": "Flooring Quiz Carousel",
+      "desc": "Two-slide carousel that opens with a common question, then points followers to the flooring quiz linked in the bio.",
+      "kicker": "Floor Coverings International",
+      "goal": "Drive followers to the flooring quiz",
+      "industry": "Home Services",
+      "stack": [
+        "fci-flooring-quiz-2"
+      ]
     },
     {
       "slug": "mj-spotlight-gracelucille",
@@ -111,21 +201,29 @@
     },
     {
       "slug": "mj-bts-quad",
-      "title": "Back to School Outfit Board",
-      "desc": "Carousel slide styling a relaxed first-week outfit around a picnic on the quad.",
+      "title": "Back to School Outfit Boards",
+      "desc": "Carousel styling outfits for the first week back, from a relaxed picnic on the quad to a polished presentation-day look, in a scrapbook style.",
       "kicker": "Madilyn James",
       "tools": "Adobe Photoshop, Canva",
       "goal": "Tie listings to a back-to-school moment students relate to",
-      "industry": "Fashion Resale"
+      "industry": "Fashion Resale",
+      "stack": [
+        "mj-bts-presentation"
+      ]
     },
     {
-      "slug": "mj-bts-presentation",
-      "title": "Back to School: Presentation Day",
-      "desc": "Carousel slide with a polished look for presentation day, in the same scrapbook style.",
+      "slug": "mj-holiday-outfits",
+      "title": "Holiday Outfit Inspo Carousel",
+      "desc": "Five-slide carousel of holiday looks, from classic reds to cozy neutrals, each with a handwritten styling tip beside the outfit.",
       "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva",
-      "goal": "Show a second outfit idea to keep followers swiping",
-      "industry": "Fashion Resale"
+      "goal": "Inspire holiday shopping in the app",
+      "industry": "Fashion Resale",
+      "stack": [
+        "mj-holiday-outfits-2",
+        "mj-holiday-outfits-3",
+        "mj-holiday-outfits-4",
+        "mj-holiday-outfits-5"
+      ]
     },
     {
       "slug": "mj-listing-dress",
@@ -138,20 +236,79 @@
     },
     {
       "slug": "fds-cui-cover",
-      "title": "Cybersecurity Carousel Cover",
-      "desc": "Cover for a carousel on the NIST SP 800-171 security areas that protect controlled unclassified information (CUI).",
-      "kicker": "Focus Data Solutions",
-      "tools": "Canva",
-      "goal": "Reach compliance-focused businesses with a timely security topic",
-      "industry": "B2B"
-    },
-    {
-      "slug": "fds-cui-summary",
-      "title": "Cybersecurity Carousel Summary",
-      "desc": "A carousel slide that breaks a dense compliance framework into five numbered points with one-line explanations.",
+      "title": "Cybersecurity Carousel: Protecting CUI",
+      "desc": "Carousel on the NIST SP 800-171 security areas that protect controlled unclassified information (CUI), breaking a dense framework into five numbered points.",
       "kicker": "Focus Data Solutions",
       "tools": "Canva",
       "goal": "Make a dense compliance framework easy to understand",
+      "industry": "B2B",
+      "stack": [
+        "fds-cui-summary"
+      ]
+    },
+    {
+      "slug": "fds-holiday-scams",
+      "title": "Real vs. Fake Holiday Scams Carousel",
+      "desc": "Twelve-slide quiz carousel that shows five holiday messages, asks followers to guess real or fake, then explains the giveaways on the next slide.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Teach followers to spot holiday phishing scams through a quiz",
+      "industry": "B2B",
+      "stack": [
+        "fds-holiday-scams-2",
+        "fds-holiday-scams-3",
+        "fds-holiday-scams-4",
+        "fds-holiday-scams-5",
+        "fds-holiday-scams-6",
+        "fds-holiday-scams-7",
+        "fds-holiday-scams-8",
+        "fds-holiday-scams-9",
+        "fds-holiday-scams-10",
+        "fds-holiday-scams-11",
+        "fds-holiday-scams-12"
+      ]
+    },
+    {
+      "slug": "fds-travel-cyber-check",
+      "title": "Holiday Travel Cyber Check Carousel",
+      "desc": "Six-slide carousel on staying secure at the airport, covering public Wi-Fi and charging stations with this-or-that questions and a final checklist.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Share practical security habits before holiday travel",
+      "industry": "B2B",
+      "stack": [
+        "fds-travel-cyber-check-2",
+        "fds-travel-cyber-check-3",
+        "fds-travel-cyber-check-4",
+        "fds-travel-cyber-check-5",
+        "fds-travel-cyber-check-6"
+      ]
+    },
+    {
+      "slug": "fds-ribbons",
+      "title": "Cybersecurity Wins Carousel",
+      "desc": "Four-slide carousel awarding blue ribbons for small everyday security wins, like not approving a random MFA request.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Reinforce good security habits with humor",
+      "industry": "B2B",
+      "stack": [
+        "fds-ribbons-2",
+        "fds-ribbons-3",
+        "fds-ribbons-4"
+      ]
+    },
+    {
+      "slug": "fds-cyber-awareness-tip",
+      "title": "Cybersecurity Awareness Month Tip",
+      "desc": "Tip graphic for Cybersecurity Awareness Month explaining why checking the full sender address helps spot phishing.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Share one quick, usable habit during Cybersecurity Awareness Month",
+      "industry": "B2B"
+    },
+    {
+      "slug": "fds-word-search",
+      "title": "Word Search Post",
+      "desc": "A word search where the first three words followers find describe what their organization needs from an IT partner.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Spark comments with a quick interactive game",
       "industry": "B2B"
     },
     {
@@ -182,6 +339,24 @@
       "industry": "B2B"
     },
     {
+      "slug": "fds-it-shouldnt-add",
+      "title": "\"IT Shouldn't Add to It\" Reel",
+      "desc": "Short reel with the line \"Your team has enough on its plate. IT shouldn't add to it,\" building phrase by phrase over desk footage.",
+      "kicker": "Focus Data Solutions",
+      "goal": "State the company's value in one memorable line",
+      "industry": "B2B",
+      "video": true
+    },
+    {
+      "slug": "fds-vision-room",
+      "title": "\"Vision for This Room\" Team Reel",
+      "desc": "Lighthearted reel that pans an empty conference room, then cuts to the team filling the table and waving.",
+      "kicker": "Focus Data Solutions",
+      "goal": "Show the people behind the company",
+      "industry": "B2B",
+      "video": true
+    },
+    {
       "slug": "kme-millennial-vs-gen-z",
       "title": "Millennial vs. Gen Z Graphic",
       "desc": "Social graphic for the agency's own feed that borrows a popular meme format to contrast two marketing teams' pitches.",
@@ -192,21 +367,31 @@
     },
     {
       "slug": "chamber-events-this-week",
-      "title": "Events This Week Cover",
-      "desc": "Carousel cover promoting a week of local events to Alexandria Chamber members and the wider community.",
+      "title": "Events This Week Carousel",
+      "desc": "Carousel promoting a week of local events to Alexandria Chamber members, with a cover and a day-by-day slide listing times, addresses and registration details.",
       "kicker": "The Chamber ALX",
       "tools": "Canva",
       "goal": "Drive attendance at the week's member events",
-      "industry": "Community & Education"
+      "industry": "Community & Education",
+      "stack": [
+        "chamber-june-12"
+      ]
     },
     {
-      "slug": "chamber-june-12",
-      "title": "Daily Event Schedule",
-      "desc": "Carousel slide listing one day's events by time, with addresses and registration details.",
+      "slug": "chamber-holiday-bars",
+      "title": "\"Wrapped Up in Alexandria\" Carousel",
+      "desc": "Seven-slide holiday guide to bars worth visiting in Alexandria, with each pair of spots tied together by a white ribbon.",
       "kicker": "The Chamber ALX",
-      "tools": "Canva",
-      "goal": "Make it easy to find and register for each event",
-      "industry": "Community & Education"
+      "goal": "Spotlight local businesses during the holiday season",
+      "industry": "Community & Education",
+      "stack": [
+        "chamber-holiday-bars-2",
+        "chamber-holiday-bars-3",
+        "chamber-holiday-bars-4",
+        "chamber-holiday-bars-5",
+        "chamber-holiday-bars-6",
+        "chamber-holiday-bars-7"
+      ]
     },
     {
       "slug": "chamber-july-events",
@@ -243,6 +428,81 @@
       "kicker": "Ellie Mental Health",
       "tools": "Adobe Illustrator",
       "goal": "Connect with newcomers to the area and make the practice feel approachable",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "ellie-starting-therapy",
+      "title": "\"Starting Therapy\" Reel",
+      "desc": "Animated text conversation where \"I'm good\" gets a gentle \"Actually?\" in reply, showing how starting therapy can begin with one honest answer.",
+      "kicker": "Ellie Mental Health",
+      "goal": "Make reaching out feel approachable",
+      "industry": "Health & Wellness",
+      "video": true
+    },
+    {
+      "slug": "ellie-december-calendar",
+      "title": "December Boundaries Reel",
+      "desc": "Reel listing gentle permissions for a packed December, like leaving early or letting good enough be enough, over a crackling fireplace.",
+      "kicker": "Ellie Mental Health",
+      "goal": "Offer relatable support during a stressful season",
+      "industry": "Health & Wellness",
+      "video": true
+    },
+    {
+      "slug": "ellie-thanksgiving-bingo",
+      "title": "Thanksgiving Bingo Reel",
+      "desc": "A bingo card of familiar family-dinner moments, from \"politics before dessert\" to stepping outside for fresh air, made to be shared.",
+      "kicker": "Ellie Mental Health",
+      "goal": "Bring humor to holiday stress and encourage shares",
+      "industry": "Health & Wellness",
+      "video": true
+    },
+    {
+      "slug": "lipoderma-series",
+      "title": "\"Your Skin, Restored\" Product Post",
+      "desc": "Product graphic pairing the jar and syringe with the line \"Your skin, restored,\" on a soft peach background.",
+      "kicker": "Lipoderma",
+      "goal": "Introduce the product with a clear, benefit-led headline",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "lipoderma-series-2",
+      "title": "\"Restore What's Yours\" Post",
+      "desc": "Close-up product shot beside a bold three-line headline, with a note on the available unit sizes.",
+      "kicker": "Lipoderma",
+      "goal": "Pair an emotional benefit with practical product details",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "lipoderma-series-3",
+      "title": "\"Support You Can See\" Post",
+      "desc": "Graphic built around a close-up of hands, tying the product to softness that fades with age.",
+      "kicker": "Lipoderma",
+      "goal": "Connect the product to a visible, relatable concern",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "lipoderma-series-4",
+      "title": "\"Backed by Science\" Post",
+      "desc": "Navy graphic framing the product in rounded photo panels above the line \"Lasting fat restoration backed by science.\"",
+      "kicker": "Lipoderma",
+      "goal": "Build credibility around the product",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "lipoderma-series-5",
+      "title": "\"Natural Structural Restoration\" Post",
+      "desc": "Minimal graphic that lets a profile photo carry the message, with a short three-word caption and the logo.",
+      "kicker": "Lipoderma",
+      "goal": "Show the result without overselling it",
+      "industry": "Health & Wellness"
+    },
+    {
+      "slug": "lipoderma-series-6",
+      "title": "Patient Fit Checklist Post",
+      "desc": "Informational graphic listing who the treatment is for, in five short points beside the product.",
+      "kicker": "Lipoderma",
+      "goal": "Make it clear who the product is for",
       "industry": "Health & Wellness"
     }
   ],

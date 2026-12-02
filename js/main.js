@@ -99,7 +99,7 @@
   // Only a parent that holds just the picture gets the shimmer; other images simply fade in.
   document.querySelectorAll('main img, main video[data-src]').forEach((el) => {
     const p = el.parentElement;
-    watchMedia(el, p && p.children.length === 1 ? p : null);
+    watchMedia(el, p && (p.children.length === 1 || p.classList.contains('slide')) ? p : null);
   });
 
   /* ---------- Page transitions for browsers without built-in ones ---------- */
@@ -255,7 +255,9 @@
     setGoal(lbGoal, slide.dataset.goal);
     if (lbKicker) { lbKicker.textContent = slide.dataset.kicker || ''; lbKicker.hidden = !slide.dataset.kicker; }
     if (lbTools) { lbTools.textContent = slide.dataset.tools ? `Made with ${slide.dataset.tools}` : ''; lbTools.hidden = !slide.dataset.tools; }
-    lbCount.textContent = `${lbCarousel.active + 1} / ${lbCarousel.slides.length}`;
+    lbCount.textContent = lbCarousel.noun
+      ? `${lbCarousel.noun} ${lbCarousel.active + 1} of ${lbCarousel.slides.length}`
+      : `${lbCarousel.active + 1} / ${lbCarousel.slides.length}`;
     lbLink.hidden = !slide.dataset.link;
     if (slide.dataset.link) {
       lbLink.querySelector('a').href = slide.dataset.link;
@@ -269,6 +271,33 @@
     showInLightbox();
     if (typeof lightbox.showModal === 'function') lightbox.showModal();
   };
+  // A photo stack is one carousel slide that stands for a multi-slide post. Opening it shows
+  // every slide in the viewer; closing returns to the gallery where it was.
+  const openStack = (cover, parent) => {
+    let list = [];
+    try { list = JSON.parse(cover.dataset.stack || '[]'); } catch (e) { list = []; }
+    if (!list.length) { openLightbox(parent); return; }
+    const noun = cover.dataset.stackNoun || 'slide';
+    const items = list.map((src) => {
+      const item = document.createElement('button');
+      ['title', 'kicker'].forEach((k) => { if (cover.dataset[k]) item.dataset[k] = cover.dataset[k]; }); // the description stays under the gallery so the slide gets the room
+      const img = document.createElement('img');
+      img.dataset.src = src;
+      item.appendChild(img);
+      return item;
+    });
+    const stack = {
+      slides: items,
+      active: 0,
+      noun: noun.charAt(0).toUpperCase() + noun.slice(1),
+      go(i) { stack.active = ((i % items.length) + items.length) % items.length; },
+      render() { parent.render(); },
+      pauseVideo() { parent.pauseVideo(); },
+    };
+    // warm up the next slides so stepping through feels instant
+    list.slice(1, 4).forEach((src) => { const pre = new Image(); pre.src = src; });
+    openLightbox(stack);
+  };
   const stepLightbox = (dir) => {
     if (!lbCarousel) return;
     lbCarousel.go(lbCarousel.active + dir);
@@ -278,11 +307,22 @@
     lightbox.querySelector('.lb-close').addEventListener('click', () => lightbox.close());
     lightbox.querySelector('.lb-prev').addEventListener('click', () => stepLightbox(-1));
     lightbox.querySelector('.lb-next').addEventListener('click', () => stepLightbox(1));
-    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+    let lbSwiped = false; // a swipe that ends on the backdrop must not close the viewer
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox && !lbSwiped) lightbox.close(); });
     lightbox.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowLeft') stepLightbox(-1);
       if (e.key === 'ArrowRight') stepLightbox(1);
     });
+    // Swipe left or right in the viewer to step through (handy for photo stacks on phones)
+    let lbStartX = null;
+    lightbox.addEventListener('pointerdown', (e) => { lbStartX = e.target.closest('button, a, video') ? null : e.clientX; });
+    lightbox.addEventListener('pointerup', (e) => {
+      if (lbStartX === null) return;
+      const dx = e.clientX - lbStartX;
+      lbStartX = null;
+      if (Math.abs(dx) > 40) { stepLightbox(dx < 0 ? 1 : -1); lbSwiped = true; setTimeout(() => { lbSwiped = false; }, 0); }
+    });
+    lightbox.addEventListener('pointercancel', () => { lbStartX = null; });
     lightbox.addEventListener('close', () => {
       lbVideo.pause();
       if (lbCarousel) lbCarousel.render();
@@ -333,6 +373,10 @@
       b.appendChild(t);
       watchMedia(t, b);
       if (slide.classList.contains('is-video')) b.classList.add('is-video');
+      if (slide.dataset.stack) {
+        b.classList.add('is-stack');
+        try { b.dataset.count = String(JSON.parse(slide.dataset.stack).length); } catch (e) {}
+      }
       b.addEventListener('click', () => go(slides.indexOf(slide)));
       thumbs.appendChild(b);
       return b;
@@ -422,8 +466,16 @@
       if (capKicker) { capKicker.textContent = s.dataset.kicker || ''; capKicker.hidden = !s.dataset.kicker; }
       if (capTools) { capTools.textContent = s.dataset.tools ? `Made with ${s.dataset.tools}` : ''; capTools.hidden = !s.dataset.tools; }
       if (capLinkWrap) {
-        capLinkWrap.hidden = !s.dataset.link;
-        if (s.dataset.link) { capLink.href = s.dataset.link; capLink.textContent = s.dataset.linkLabel || 'Open'; }
+        capLinkWrap.hidden = !(s.dataset.link || s.dataset.stack);
+        if (s.dataset.stack) {
+          let count = 0;
+          try { count = JSON.parse(s.dataset.stack).length; } catch (e) {}
+          capLink.href = `#${s.dataset.slug || ''}`;
+          capLink.removeAttribute('target');
+          capLink.textContent = `View all ${count} ${s.dataset.stackNoun || 'slide'}s`;
+        } else if (s.dataset.link) {
+          capLink.href = s.dataset.link; capLink.target = '_blank'; capLink.textContent = s.dataset.linkLabel || 'Open';
+        }
       }
     }
 
@@ -432,6 +484,14 @@
       render();
     }
 
+    if (capLink) {
+      capLink.addEventListener('click', (e) => {
+        const s = slides[api.active];
+        if (!s || !s.dataset.stack) return;
+        e.preventDefault();
+        openStack(s, api);
+      });
+    }
     root.querySelector('.car-prev').addEventListener('click', () => go(api.active - 1));
     root.querySelector('.car-next').addEventListener('click', () => go(api.active + 1));
 
@@ -440,7 +500,7 @@
       slide.addEventListener('click', () => {
         if (swiped) return;
         const i = slides.indexOf(slide);
-        if (i === api.active) openLightbox(api);
+        if (i === api.active) { if (slide.dataset.stack) openStack(slide, api); else openLightbox(api); }
         else go(i);
       });
     });
