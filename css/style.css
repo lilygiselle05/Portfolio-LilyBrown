@@ -1245,3 +1245,30 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .5s cubic
 
 /* Keep the page width constant whether or not a scrollbar is showing (no sideways jump on load) */
 html { scrollbar-gutter: stable; }
+
+/* Client filter above the KME gallery: "All" plus one button per client */
+.car-filter {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  max-width: var(--wrap, 1288px); margin: clamp(14px, 1.6vw, 20px) auto 0;
+  padding-inline: var(--gutter-l) var(--gutter-r);
+}
+.car-filter-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 11px 6px; border: 2px solid var(--pink); border-radius: var(--radius);
+  background: transparent; color: var(--cream); cursor: pointer;
+  font: 700 13px/1 var(--display); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap;
+  transition: background-color .2s, color .2s;
+}
+.car-filter-btn span { font-size: 11px; opacity: .7; font-variant-numeric: tabular-nums; }
+.car-filter-btn:hover { background: rgb(245 153 183 / .2); }
+.car-filter-btn.is-active { background: var(--pink); color: var(--brown); }
+.car-filter-btn.is-active span { opacity: .8; }
+.car-filter + .carousel { margin-top: clamp(14px, 1.8vw, 24px); }
+.slide.is-filtered, .car-thumb.is-filtered { display: none; }
+.carousel.is-single .car-btn { display: none; }
+@media (max-width: 720px) {
+  /* one swipeable row on phones instead of several wrapped lines */
+  .car-filter { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .car-filter::-webkit-scrollbar { display: none; }
+  .car-filter-btn { flex: none; }
+}

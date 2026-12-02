@@ -295,8 +295,9 @@
   const GAP = 0.05;  // gap between side frames, same units
 
   document.querySelectorAll('[data-carousel]').forEach((root) => {
-    const slides = [...root.querySelectorAll('.slide')];
-    const n = slides.length;
+    const all = [...root.querySelectorAll('.slide')];
+    let slides = all; // the pieces currently shown (all of them, or one client's when filtered)
+    let n = slides.length;
     const caption = root.nextElementSibling && root.nextElementSibling.classList.contains('car-caption')
       ? root.nextElementSibling : null;
     const capTitle = caption && caption.querySelector('.car-title');
@@ -306,7 +307,7 @@
     const capTools = caption && caption.querySelector('.car-tools');
     const capLinkWrap = caption && caption.querySelector('.car-link');
     const capLink = capLinkWrap && capLinkWrap.querySelector('a');
-    const api = { slides, active: Math.min(Number(root.dataset.start) || 0, n - 1), go, render, pauseVideo };
+    const api = { get slides() { return slides; }, active: Math.min(Number(root.dataset.start) || 0, n - 1), go, render, pauseVideo };
 
     // Counter ("3 / 27") and a scrolling thumbnail row to jump straight to any piece
     const meta = document.createElement('div');
@@ -317,7 +318,7 @@
     thumbs.className = 'car-thumbs';
     thumbs.setAttribute('role', 'group');
     thumbs.setAttribute('aria-label', 'Jump to a piece');
-    const thumbBtns = slides.map((slide, i) => {
+    const thumbBtns = all.map((slide, i) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'car-thumb';
@@ -330,7 +331,7 @@
       b.appendChild(t);
       watchMedia(t, b);
       if (slide.classList.contains('is-video')) b.classList.add('is-video');
-      b.addEventListener('click', () => go(i));
+      b.addEventListener('click', () => go(slides.indexOf(slide)));
       thumbs.appendChild(b);
       return b;
     });
@@ -348,7 +349,7 @@
     (caption || root).after(meta);
 
     function pauseVideo() {
-      slides.forEach((s) => { const v = s.querySelector('video'); if (v) v.pause(); });
+      all.forEach((s) => { const v = s.querySelector('video'); if (v) v.pause(); });
     }
 
     // A hidden probe reports the box width (--w) in pixels at the current screen size
@@ -400,12 +401,13 @@
           else v.pause();
         }
       });
+      const activeAt = all.indexOf(slides[api.active]);
       thumbBtns.forEach((b, i) => {
-        b.classList.toggle('is-active', i === api.active);
-        if (i === api.active) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+        b.classList.toggle('is-active', i === activeAt);
+        if (i === activeAt) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
       });
       // Keep the current thumbnail in view inside the row (without scrolling the page)
-      const tb = thumbBtns[api.active];
+      const tb = thumbBtns[activeAt];
       if (tb && thumbs.scrollWidth > thumbs.clientWidth) {
         const target = tb.offsetLeft - (thumbs.clientWidth - tb.offsetWidth) / 2;
         thumbs.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
@@ -432,9 +434,10 @@
     root.querySelector('.car-next').addEventListener('click', () => go(api.active + 1));
 
     let swiped = false;
-    slides.forEach((slide, i) => {
+    all.forEach((slide) => {
       slide.addEventListener('click', () => {
         if (swiped) return;
+        const i = slides.indexOf(slide);
         if (i === api.active) openLightbox(api);
         else go(i);
       });
@@ -460,13 +463,62 @@
     });
     root.addEventListener('pointercancel', () => { startX = null; });
 
+    // Optional filter buttons (data-filter="kicker" on the carousel): "All" plus one per client.
+    // Choosing one narrows the carousel, its thumbnails and the full-size viewer to that client's work.
+    let filterBtns = [];
+    function applyFilter(value) {
+      slides = value ? all.filter((s) => s.dataset.kicker === value) : all;
+      n = slides.length;
+      all.forEach((s, i) => {
+        const on = slides.includes(s);
+        s.classList.toggle('is-filtered', !on);
+        if (!on) { s.classList.remove('is-active'); s.tabIndex = -1; }
+        thumbBtns[i].classList.toggle('is-filtered', !on);
+      });
+      pauseVideo();
+      api.active = 0;
+      filterBtns.forEach((b) => {
+        const on = b.dataset.value === value;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      root.classList.toggle('is-single', n === 1);
+      render();
+    }
+    if (root.dataset.filter === 'kicker') {
+      const names = [...new Set(all.map((s) => s.dataset.kicker).filter(Boolean))];
+      if (names.length > 1) {
+        const bar = document.createElement('div');
+        bar.className = 'car-filter';
+        bar.setAttribute('role', 'group');
+        bar.setAttribute('aria-label', 'Filter work samples by client');
+        filterBtns = ['', ...names].map((value) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'car-filter-btn';
+          b.dataset.value = value;
+          b.textContent = value || 'All';
+          const num = document.createElement('span');
+          num.textContent = String(value ? all.filter((s) => s.dataset.kicker === value).length : all.length);
+          b.append(' ', num);
+          b.setAttribute('aria-pressed', value ? 'false' : 'true');
+          if (!value) b.classList.add('is-active');
+          b.addEventListener('click', () => applyFilter(value));
+          bar.appendChild(b);
+          return b;
+        });
+        root.before(bar);
+      }
+    }
+
     // Links like kme-digital.html#bfc-website-launch open that piece directly
     const openFromHash = (scroll) => {
       const id = decodeURIComponent(location.hash.slice(1));
       if (!id) return;
-      const i = slides.findIndex((s) => s.dataset.slug === id);
-      if (i === -1) return;
-      go(i);
+      const target = all.find((s) => s.dataset.slug === id);
+      if (!target) return;
+      if (!slides.includes(target)) applyFilter(''); // a linked piece outside the current filter
+      go(slides.indexOf(target));
       if (scroll) root.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
     };
     openFromHash(true);
