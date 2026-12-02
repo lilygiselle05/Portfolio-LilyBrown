@@ -1,5 +1,7 @@
 (() => {
   const html = document.documentElement;
+  // An older saved copy of a page may still add the loader's previous class names; clear them.
+  html.classList.remove('intro', 'intro-quick', 'intro-done');
 
   /* ---------- Loading screen: stays at least ~1.2s and lifts only once the page is fully ready:
      the page has loaded, the fonts are in, and every picture on the opening screen (including the

@@ -306,7 +306,8 @@ html.lb-loading-done .loader-inner, html.lb-loading-done .loader-inner * { anima
 
 /* ---------- Home: intro ---------- */
 .home-intro { padding-block: clamp(28px, 4.4vw, 60px) clamp(44px, 7vw, 96px); }
-.intro { max-width: 1071px; }
+/* scoped to Home on purpose: a bare ".intro" rule once also matched a class on <html> and squeezed every page */
+.home-intro .intro { max-width: 1071px; }
 .tags {
   list-style: none; margin: 0 0 clamp(10px, 1.1vw, 15px); padding: 0;
   display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px;

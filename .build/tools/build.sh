@@ -2,6 +2,9 @@
 # Generates the portfolio's HTML pages. Usage: build.sh <site-folder>
 set -e
 OUT="$1"
+# Short fingerprint of the stylesheet and script. Pages link them as style.css?v=...; when either file
+# changes, the address changes, so a browser can never pair a new page with stale saved files.
+VER=$(cat "$OUT/css/style.css" "$OUT/js/main.js" | md5 -q | cut -c1-8)
 
 cur() { [ "$1" = "$2" ] && printf ' aria-current="page"'; true; }
 back() { [ -n "$1" ] && printf '\n    <a class="nav-back" href="%s" aria-label="Back to %s"><svg aria-hidden="true"><use href="#i-prev"/></svg><span class="nav-back-full">%s</span><span class="nav-back-short">Back</span></a>' "$1" "$2" "$2"; true; }
@@ -37,7 +40,7 @@ cat <<EOF
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Jost:wght@700&family=Nothing+You+Could+Do&family=Pinyon+Script&family=Rock+Salt&display=block">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=$VER">
 </head>
 <body class="$4">
 
@@ -131,9 +134,9 @@ cat <<'EOF'
 </dialog>
 EOF
 fi
-cat <<'EOF'
+cat <<EOF
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=$VER"></script>
 </body>
 </html>
 EOF
