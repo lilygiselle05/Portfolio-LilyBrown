@@ -20,8 +20,9 @@
 <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <script>if (!('onpagereveal' in window)) document.documentElement.classList.add('no-vt');</script>
-<!-- Loading screen: shown once per visit (first page only), skipped when animations are turned off -->
-<script>try { (function (h) { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; if (!sessionStorage.getItem('lb-intro')) { h.classList.add('lb-loading'); sessionStorage.setItem('lb-intro', '1'); } else { h.classList.add('lb-loading', 'lb-loading-quick'); addEventListener('pagereveal', function (e) { if (e.viewTransition) h.classList.remove('lb-loading', 'lb-loading-quick'); }); } })(document.documentElement); } catch (e) {}</script>
+<!-- Loading screen: the full intro plays on every fresh load (typed address, refresh, link from another site).
+     Moving between pages inside the site skips it and cross-fades instead. Skipped when animations are turned off. -->
+<script>try { (function (h) { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; var nav = performance.getEntriesByType('navigation')[0]; var type = nav ? nav.type : 'navigate'; var inSite = type === 'back_forward' || (type === 'navigate' && document.referrer.indexOf(location.origin + '/') === 0); if (!inSite) { h.classList.add('lb-loading'); } else { h.classList.add('lb-loading', 'lb-loading-quick'); addEventListener('pagereveal', function (e) { if (e.viewTransition) h.classList.remove('lb-loading', 'lb-loading-quick'); }); } })(document.documentElement); } catch (e) {}</script>
 <!-- Loads the next page in the background when a visitor hovers a link, so it opens instantly (Chrome/Edge) -->
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"selector_matches":"a[href$='.html']"},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
