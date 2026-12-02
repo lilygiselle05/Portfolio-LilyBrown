@@ -64,7 +64,7 @@ h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
 
 /* ---------- Loading screen (first page of a visit) ---------- */
 .intro-screen { display: none; }
-html.intro .intro-screen {
+html.lb-loading .intro-screen {
   display: grid; place-items: center;
   position: fixed; inset: 0; z-index: 300;
   background: var(--cream);
@@ -72,14 +72,18 @@ html.intro .intro-screen {
   /* Safety net: fades out on its own even if the page never reports "loaded" */
   animation: intro-out .5s ease 10.5s forwards;
 }
-html.intro.intro-done .intro-screen { animation: intro-out .75s cubic-bezier(.4, 0, .2, 1) forwards; }
+html.lb-loading.lb-loading-done .intro-screen { animation: loader-lift .75s cubic-bezier(.4, 0, .2, 1) forwards; }
 /* Fresh loads after the first page of a visit (a refresh or a page opened directly): the same cover
    hides the page until it is fully laid out, but with no minimum time; the logo only fades in if the
    wait is long enough to notice. Clicking between pages keeps the cross-fade instead. */
-html.intro-quick .intro-screen { animation-delay: 4.5s; }
-html.intro-quick .loader-inner { opacity: 0; animation: quick-logo .3s ease .45s forwards; }
-html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .5s cubic-bezier(.4, 0, .2, 1) forwards; }
+html.lb-loading-quick .intro-screen { animation-delay: 4.5s; }
+html.lb-loading-quick .loader-inner { opacity: 0; animation: quick-logo .3s ease .45s forwards; }
+html.lb-loading.lb-loading-quick.lb-loading-done .intro-screen { animation: loader-lift .5s cubic-bezier(.4, 0, .2, 1) forwards; }
+/* Once the lift starts, the logo stays as it is (hidden if it had not appeared yet) and fades with the cover */
+html.lb-loading-done .loader-inner, html.lb-loading-done .loader-inner * { animation-play-state: paused; }
 @keyframes quick-logo { to { opacity: 1; } }
+/* The lift has its own name: reusing "intro-out" (already running as the safety net) would skip straight to the end */
+@keyframes loader-lift { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
 .loader-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .loader-logo {
   width: clamp(96px, 14vw, 150px); height: auto; aspect-ratio: 1; object-fit: cover; clip-path: circle(47.5%);

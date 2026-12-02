@@ -5,9 +5,9 @@
      the page has loaded, the fonts are in, and every picture on the opening screen (including the
      carousel's visible slides and reel stills) has loaded and decoded. A 10s cap means a slow or
      broken image can never leave the loading screen stuck. ---------- */
-  if (html.classList.contains('intro')) {
+  if (html.classList.contains('lb-loading')) {
     const shownAt = performance.now();
-    const quick = html.classList.contains('intro-quick'); // repeat load: no minimum time
+    const quick = html.classList.contains('lb-loading-quick'); // repeat load: no minimum time
     let done = false;
     const finish = () => {
       if (done) return;
@@ -20,8 +20,8 @@
         const lift = () => {
           if (lifted) return;
           lifted = true;
-          html.classList.add('intro-done');
-          setTimeout(() => html.classList.remove('intro', 'intro-done', 'intro-quick'), quick ? 560 : 800);
+          html.classList.add('lb-loading-done');
+          setTimeout(() => html.classList.remove('lb-loading', 'lb-loading-done', 'lb-loading-quick'), quick ? 560 : 800);
         };
         requestAnimationFrame(() => requestAnimationFrame(lift));
         setTimeout(lift, 150);
