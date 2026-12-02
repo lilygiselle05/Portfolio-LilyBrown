@@ -1365,3 +1365,17 @@ html { scrollbar-gutter: stable; }
 }
 .lb-figure { touch-action: pan-y; }
 .lb-figure img { -webkit-user-drag: none; user-select: none; }
+
+/* Role pages: a tighter top so the gallery starts higher; KME's results row is compact */
+.role-head { padding-top: clamp(14px, 1.9vw, 26px); }
+.role-sub { margin-top: .25em; }
+.featured-results { max-width: 720px; padding-top: clamp(8px, 1.1vw, 14px); padding-bottom: 0; }
+.fr-grid { margin-top: 9px; gap: 8px; }
+.fr-grid li { padding: 7px 8px 8px; gap: 2px; }
+.fr-grid b { font-size: clamp(18px, 1.6vw, 23px); }
+.fr-grid span { font-size: 10.5px; }
+.fr-grid small { font-size: 10.5px; margin-top: 1px; line-height: 1.25; }
+.featured-results .results-source { margin-top: 6px; font-size: 11px; }
+.samples-title { margin-top: clamp(14px, 1.7vw, 22px); }
+.car-folders { margin-top: clamp(12px, 1.4vw, 18px); }
+.car-folders + .carousel { margin-top: clamp(12px, 1.6vw, 22px); }
