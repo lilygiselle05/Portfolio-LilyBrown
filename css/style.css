@@ -1246,7 +1246,7 @@ html.intro.intro-quick.intro-done .intro-screen { animation: intro-out .5s cubic
 /* Keep the page width constant whether or not a scrollbar is showing (no sideways jump on load) */
 html { scrollbar-gutter: stable; }
 
-/* Client filter above the KME gallery: "All" plus one button per client */
+/* Industry filter above the KME gallery: "All" plus one button per industry */
 .car-filter {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
   max-width: var(--wrap, 1288px); margin: clamp(14px, 1.6vw, 20px) auto 0;

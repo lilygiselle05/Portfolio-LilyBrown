@@ -7,7 +7,8 @@
       "desc": "Animated post promoting the launch of the company's newly finished website, with the homepage shown on a tablet in front of a finished fence.",
       "kicker": "Builders Fence Company",
       "tools": "Canva, Adobe After Effects",
-      "goal": "Drive followers to the client's new website"
+      "goal": "Drive followers to the client's new website",
+      "industry": "Home Services"
     },
     {
       "slug": "bfc-worth-the-money",
@@ -15,7 +16,8 @@
       "desc": "Cover slide for a carousel on five fence upgrades worth the investment, set in a muted olive palette that reads calm and premium.",
       "kicker": "Builders Fence Company",
       "tools": "Canva",
-      "goal": "Position the company as a trusted expert and get the carousel saved"
+      "goal": "Position the company as a trusted expert and get the carousel saved",
+      "industry": "Home Services"
     },
     {
       "slug": "bfc-wide-gate",
@@ -23,7 +25,8 @@
       "desc": "The first tip in the carousel. A numbered card keeps every slide consistent while the project photo does the selling.",
       "kicker": "Builders Fence Company",
       "tools": "Canva",
-      "goal": "Turn a practical tip into a reason to consider an upgrade"
+      "goal": "Turn a practical tip into a reason to consider an upgrade",
+      "industry": "Home Services"
     },
     {
       "slug": "bfc-word-search",
@@ -31,7 +34,8 @@
       "desc": "A word search graphic made to build community and social engagement by asking followers to comment the first word they spot.",
       "kicker": "Builders Fence Company",
       "tools": "Adobe Illustrator",
-      "goal": "Spark comments to boost reach and community engagement"
+      "goal": "Spark comments to boost reach and community engagement",
+      "industry": "Home Services"
     },
     {
       "slug": "bfc-review",
@@ -39,7 +43,8 @@
       "desc": "A five-star customer quote placed over the finished wood privacy fence, so the testimonial and the result are seen together.",
       "kicker": "Builders Fence Company",
       "tools": "Canva",
-      "goal": "Build trust with social proof from a real customer"
+      "goal": "Build trust with social proof from a real customer",
+      "industry": "Home Services"
     },
     {
       "slug": "nova-asphalt-roofing",
@@ -47,7 +52,8 @@
       "desc": "Checklist graphic on the benefits of asphalt roofing, built to be read in a few seconds and saved for later.",
       "kicker": "NOVA Exteriors",
       "tools": "Canva",
-      "goal": "Educate homeowners and earn saves for later"
+      "goal": "Educate homeowners and earn saves for later",
+      "industry": "Home Services"
     },
     {
       "slug": "nova-before",
@@ -55,7 +61,8 @@
       "desc": "Opening slide of a carousel showcasing a window project. The large label and arrow prompt followers to swipe for the finished result.",
       "kicker": "NOVA Exteriors",
       "tools": "Canva",
-      "goal": "Hook viewers to swipe and see the transformation"
+      "goal": "Hook viewers to swipe and see the transformation",
+      "industry": "Home Services"
     },
     {
       "slug": "nova-after",
@@ -63,7 +70,71 @@
       "desc": "The second half of the window project showcase, shot from the same angle so the finished exterior is easy to compare.",
       "kicker": "NOVA Exteriors",
       "tools": "Canva",
-      "goal": "Prove the quality of the work with a clear side-by-side result"
+      "goal": "Prove the quality of the work with a clear side-by-side result",
+      "industry": "Home Services"
+    },
+    {
+      "slug": "mj-spotlight-gracelucille",
+      "title": "Seller Spotlight",
+      "desc": "Graphic spotlighting seller gracelucille's shop page and favorite pieces, framed by a bold zebra border.",
+      "kicker": "Madilyn James",
+      "tools": "Canva",
+      "goal": "Spotlight sellers to grow the marketplace community",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-spotlight-vintage",
+      "title": "Seller Spotlight",
+      "desc": "Graphic designed as a lanyard badge, introducing a vintage seller through three styled looks.",
+      "kicker": "Madilyn James",
+      "tools": "Canva",
+      "goal": "Introduce a featured seller and send shoppers to their shop",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-handpicked",
+      "title": "Handpicked Fall Edit",
+      "desc": "Carousel cover with a curated fall outfit laid out in a basket under an apple tree.",
+      "kicker": "Madilyn James",
+      "tools": "Canva",
+      "goal": "Inspire fall shopping through a curated edit",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-fall-plans",
+      "title": "Fall Mood Board",
+      "desc": "Carousel cover collaging fall finds and cozy props, with a nudge to search the items in the app and save the post.",
+      "kicker": "Madilyn James",
+      "tools": "Canva",
+      "goal": "Get followers to search the items in the app and save the post",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-bts-quad",
+      "title": "Back to School Outfit Board",
+      "desc": "Carousel slide styling a relaxed first-week outfit around a picnic on the quad.",
+      "kicker": "Madilyn James",
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Tie listings to a back-to-school moment students relate to",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-bts-presentation",
+      "title": "Back to School: Presentation Day",
+      "desc": "Carousel slide with a polished look for presentation day, in the same scrapbook style.",
+      "kicker": "Madilyn James",
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Show a second outfit idea to keep followers swiping",
+      "industry": "Fashion Resale"
+    },
+    {
+      "slug": "mj-listing-dress",
+      "title": "Featured Listing",
+      "desc": "Carousel slide for a dress listed in the app, styled as a pinned note on a desk.",
+      "kicker": "Madilyn James",
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Drive shoppers to a specific listing in the app",
+      "industry": "Fashion Resale"
     },
     {
       "slug": "fds-cui-cover",
@@ -71,7 +142,8 @@
       "desc": "Cover for a carousel on the NIST SP 800-171 security areas that protect controlled unclassified information (CUI).",
       "kicker": "Focus Data Solutions",
       "tools": "Canva",
-      "goal": "Reach compliance-focused businesses with a timely security topic"
+      "goal": "Reach compliance-focused businesses with a timely security topic",
+      "industry": "B2B"
     },
     {
       "slug": "fds-cui-summary",
@@ -79,7 +151,8 @@
       "desc": "A carousel slide that breaks a dense compliance framework into five numbered points with one-line explanations.",
       "kicker": "Focus Data Solutions",
       "tools": "Canva",
-      "goal": "Make a dense compliance framework easy to understand"
+      "goal": "Make a dense compliance framework easy to understand",
+      "industry": "B2B"
     },
     {
       "slug": "fds-choose-your-it-problem",
@@ -87,7 +160,8 @@
       "desc": "Cover of an engagement-focused graphic that has followers trace the line to their biggest IT headache.",
       "kicker": "Focus Data Solutions",
       "tools": "Adobe Illustrator",
-      "goal": "Drive engagement by having followers pick their biggest IT pain point"
+      "goal": "Drive engagement by having followers pick their biggest IT pain point",
+      "industry": "B2B"
     },
     {
       "slug": "fds-faq",
@@ -95,7 +169,8 @@
       "desc": "Answers what sets the team apart from basic IT support, paired with a candid desk photo to keep a technical topic personal.",
       "kicker": "Focus Data Solutions",
       "tools": "Canva",
-      "goal": "Differentiate the company from basic IT support"
+      "goal": "Differentiate the company from basic IT support",
+      "industry": "B2B"
     },
     {
       "slug": "fds-250th-july-4",
@@ -103,7 +178,53 @@
       "desc": "Holiday graphic marking America's 250th birthday in the company's navy and magenta palette.",
       "kicker": "Focus Data Solutions",
       "tools": "Canva",
-      "goal": "Stay visible on a major holiday while staying on brand"
+      "goal": "Stay visible on a major holiday while staying on brand",
+      "industry": "B2B"
+    },
+    {
+      "slug": "kme-millennial-vs-gen-z",
+      "title": "Millennial vs. Gen Z Graphic",
+      "desc": "Social graphic for the agency's own feed that borrows a popular meme format to contrast two marketing teams' pitches.",
+      "kicker": "KME.Digital",
+      "tools": "Adobe Photoshop, Canva",
+      "goal": "Show the agency's personality with a familiar meme format",
+      "industry": "B2B"
+    },
+    {
+      "slug": "chamber-events-this-week",
+      "title": "Events This Week Cover",
+      "desc": "Carousel cover promoting a week of local events to Alexandria Chamber members and the wider community.",
+      "kicker": "The Chamber ALX",
+      "tools": "Canva",
+      "goal": "Drive attendance at the week's member events",
+      "industry": "Community & Education"
+    },
+    {
+      "slug": "chamber-june-12",
+      "title": "Daily Event Schedule",
+      "desc": "Carousel slide listing one day's events by time, with addresses and registration details.",
+      "kicker": "The Chamber ALX",
+      "tools": "Canva",
+      "goal": "Make it easy to find and register for each event",
+      "industry": "Community & Education"
+    },
+    {
+      "slug": "chamber-july-events",
+      "title": "July Events Calendar",
+      "desc": "Event calendar graphic highlighting the month's two signature Chamber events, with photos pinned to the dates.",
+      "kicker": "The Chamber ALX",
+      "tools": "Canva",
+      "goal": "Promote the month's two signature events early",
+      "industry": "Community & Education"
+    },
+    {
+      "slug": "raiders-meet-up",
+      "title": "Raiders Meet Up",
+      "desc": "Social graphic reporting the cadets' third-place finish in a mixed competition, set in gold over an action photo.",
+      "kicker": "Massanutten Academy",
+      "tools": "Canva",
+      "goal": "Celebrate the cadets' win and build school pride",
+      "industry": "Community & Education"
     },
     {
       "slug": "ellie-in-my-control",
@@ -112,7 +233,8 @@
       "desc": "Video reel that sorts everyday worries into what you can and can't control as coffee pours over ice.",
       "kicker": "Ellie Mental Health",
       "tools": "CapCut",
-      "goal": "Offer a relatable coping tool that viewers want to share"
+      "goal": "Offer a relatable coping tool that viewers want to share",
+      "industry": "Health & Wellness"
     },
     {
       "slug": "ellie-belonging",
@@ -120,103 +242,8 @@
       "desc": "A gentle message for people new to the area about how long it takes to feel at home, set on a historic Old Town street.",
       "kicker": "Ellie Mental Health",
       "tools": "Adobe Illustrator",
-      "goal": "Connect with newcomers to the area and make the practice feel approachable"
-    },
-    {
-      "slug": "chamber-events-this-week",
-      "title": "Events This Week Cover",
-      "desc": "Carousel cover promoting a week of local events to Alexandria Chamber members and the wider community.",
-      "kicker": "The Chamber ALX",
-      "tools": "Canva",
-      "goal": "Drive attendance at the week's member events"
-    },
-    {
-      "slug": "chamber-june-12",
-      "title": "Daily Event Schedule",
-      "desc": "Carousel slide listing one day's events by time, with addresses and registration details.",
-      "kicker": "The Chamber ALX",
-      "tools": "Canva",
-      "goal": "Make it easy to find and register for each event"
-    },
-    {
-      "slug": "chamber-july-events",
-      "title": "July Events Calendar",
-      "desc": "Event calendar graphic highlighting the month's two signature Chamber events, with photos pinned to the dates.",
-      "kicker": "The Chamber ALX",
-      "tools": "Canva",
-      "goal": "Promote the month's two signature events early"
-    },
-    {
-      "slug": "mj-spotlight-gracelucille",
-      "title": "Seller Spotlight",
-      "desc": "Graphic spotlighting seller gracelucille's shop page and favorite pieces, framed by a bold zebra border.",
-      "kicker": "Madilyn James",
-      "tools": "Canva",
-      "goal": "Spotlight sellers to grow the marketplace community"
-    },
-    {
-      "slug": "mj-spotlight-vintage",
-      "title": "Seller Spotlight",
-      "desc": "Graphic designed as a lanyard badge, introducing a vintage seller through three styled looks.",
-      "kicker": "Madilyn James",
-      "tools": "Canva",
-      "goal": "Introduce a featured seller and send shoppers to their shop"
-    },
-    {
-      "slug": "mj-handpicked",
-      "title": "Handpicked Fall Edit",
-      "desc": "Carousel cover with a curated fall outfit laid out in a basket under an apple tree.",
-      "kicker": "Madilyn James",
-      "tools": "Canva",
-      "goal": "Inspire fall shopping through a curated edit"
-    },
-    {
-      "slug": "mj-fall-plans",
-      "title": "Fall Mood Board",
-      "desc": "Carousel cover collaging fall finds and cozy props, with a nudge to search the items in the app and save the post.",
-      "kicker": "Madilyn James",
-      "tools": "Canva",
-      "goal": "Get followers to search the items in the app and save the post"
-    },
-    {
-      "slug": "mj-bts-quad",
-      "title": "Back to School Outfit Board",
-      "desc": "Carousel slide styling a relaxed first-week outfit around a picnic on the quad.",
-      "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva",
-      "goal": "Tie listings to a back-to-school moment students relate to"
-    },
-    {
-      "slug": "mj-bts-presentation",
-      "title": "Back to School: Presentation Day",
-      "desc": "Carousel slide with a polished look for presentation day, in the same scrapbook style.",
-      "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva",
-      "goal": "Show a second outfit idea to keep followers swiping"
-    },
-    {
-      "slug": "mj-listing-dress",
-      "title": "Featured Listing",
-      "desc": "Carousel slide for a dress listed in the app, styled as a pinned note on a desk.",
-      "kicker": "Madilyn James",
-      "tools": "Adobe Photoshop, Canva",
-      "goal": "Drive shoppers to a specific listing in the app"
-    },
-    {
-      "slug": "raiders-meet-up",
-      "title": "Raiders Meet Up",
-      "desc": "Social graphic reporting the cadets' third-place finish in a mixed competition, set in gold over an action photo.",
-      "kicker": "Massanutten Academy",
-      "tools": "Canva",
-      "goal": "Celebrate the cadets' win and build school pride"
-    },
-    {
-      "slug": "kme-millennial-vs-gen-z",
-      "title": "Millennial vs. Gen Z Graphic",
-      "desc": "Social graphic for the agency's own feed that borrows a popular meme format to contrast two marketing teams' pitches.",
-      "kicker": "KME.Digital",
-      "tools": "Adobe Photoshop, Canva",
-      "goal": "Show the agency's personality with a familiar meme format"
+      "goal": "Connect with newcomers to the area and make the practice feel approachable",
+      "industry": "Health & Wellness"
     }
   ],
   "sli": [

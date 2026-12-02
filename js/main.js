@@ -463,11 +463,13 @@
     });
     root.addEventListener('pointercancel', () => { startX = null; });
 
-    // Optional filter buttons (data-filter="kicker" on the carousel): "All" plus one per client.
-    // Choosing one narrows the carousel, its thumbnails and the full-size viewer to that client's work.
+    // Optional filter buttons: data-filter on the carousel names the slide attribute to group by
+    // ("industry" reads data-industry). "All" plus one button per group; choosing one narrows the
+    // carousel, its thumbnails and the full-size viewer to that group.
+    const filterKey = root.dataset.filter || '';
     let filterBtns = [];
     function applyFilter(value) {
-      slides = value ? all.filter((s) => s.dataset.kicker === value) : all;
+      slides = value ? all.filter((s) => s.dataset[filterKey] === value) : all;
       n = slides.length;
       all.forEach((s, i) => {
         const on = slides.includes(s);
@@ -485,13 +487,13 @@
       root.classList.toggle('is-single', n === 1);
       render();
     }
-    if (root.dataset.filter === 'kicker') {
-      const names = [...new Set(all.map((s) => s.dataset.kicker).filter(Boolean))];
+    if (filterKey) {
+      const names = [...new Set(all.map((s) => s.dataset[filterKey]).filter(Boolean))];
       if (names.length > 1) {
         const bar = document.createElement('div');
         bar.className = 'car-filter';
         bar.setAttribute('role', 'group');
-        bar.setAttribute('aria-label', 'Filter work samples by client');
+        bar.setAttribute('aria-label', `Filter work samples by ${filterKey}`);
         filterBtns = ['', ...names].map((value) => {
           const b = document.createElement('button');
           b.type = 'button';
@@ -499,7 +501,7 @@
           b.dataset.value = value;
           b.textContent = value || 'All';
           const num = document.createElement('span');
-          num.textContent = String(value ? all.filter((s) => s.dataset.kicker === value).length : all.length);
+          num.textContent = String(value ? all.filter((s) => s.dataset[filterKey] === value).length : all.length);
           b.append(' ', num);
           b.setAttribute('aria-pressed', value ? 'false' : 'true');
           if (!value) b.classList.add('is-active');

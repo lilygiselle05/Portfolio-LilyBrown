@@ -11,6 +11,7 @@ jq -r --arg key "$1" --rawfile dims "$D/dims.tsv" '
     + (if $it.kicker then " data-kicker=\"" + ($it.kicker|@html) + "\"" else "" end)
     + (if $it.tools then " data-tools=\"" + ($it.tools|@html) + "\"" else "" end)
     + (if $it.goal then " data-goal=\"" + ($it.goal|@html) + "\"" else "" end)
+    + (if $it.industry then " data-industry=\"" + ($it.industry|@html) + "\"" else "" end)
     + " data-slug=\"" + ($it.slug | gsub("/"; "-")) + "\""
     + " data-thumb=\"images/work/thumbs/" + $it.slug + ".jpg\">"
     + (if $it.video

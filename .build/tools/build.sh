@@ -419,7 +419,7 @@ cat <<'EOF'
     </section>
   </div>
   <h2 class="samples-title wrap">Work Samples</h2>
-  <div class="carousel" data-carousel data-filter="kicker" data-start="0" aria-roledescription="carousel" aria-label="KME.Digital work samples">
+  <div class="carousel" data-carousel data-filter="industry" data-start="0" aria-roledescription="carousel" aria-label="KME.Digital work samples">
 EOF
 bash "$(dirname "$0")/slides.sh" kme
 cat <<'EOF'
